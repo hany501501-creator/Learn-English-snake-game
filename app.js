@@ -97,3 +97,19 @@ let lastOrientation=innerWidth>innerHeight;
 window.addEventListener('resize',()=>{let now=innerWidth>innerHeight;if(now!==lastOrientation){lastOrientation=now;if(round?.running&&!round.paused)pause();notify('🔄 تغيّر اتجاه الجهاز؛ أوقفت اللعبة مؤقتًا لحماية تقدمك.')}updateTabletTip();draw()});
 for(let b of document.querySelectorAll('.pad button')){b.addEventListener('pointerdown',()=>b.classList.add('pressed'));for(let event of ['pointerup','pointercancel','pointerleave'])b.addEventListener(event,()=>b.classList.remove('pressed'))}
 updateTabletTip();
+
+// V19.3: Focus mode is visual only. Never change the saved student database.
+let mobileFocus=false;
+function setMobileFocus(on){
+ mobileFocus=!!on;
+ document.body.classList.toggle('focus-mode',mobileFocus);
+ $('focusBtn').setAttribute('aria-pressed',String(mobileFocus));
+ $('focusExit').hidden=!mobileFocus;
+ if(mobileFocus&&round?.running&&!round.paused){} // Keep the current round running.
+}
+$('focusBtn').addEventListener('click',()=>setMobileFocus(!mobileFocus));
+$('focusExit').addEventListener('click',()=>setMobileFocus(false));
+$('teacherTab').addEventListener('click',()=>setMobileFocus(false));
+$('studentTab').addEventListener('click',()=>setMobileFocus(false));
+// Shorten the instructions only on mobile; preserve all touch gesture handlers.
+if(matchMedia('(max-width:699px)').matches){$('tabletTip').textContent='👆 اسحب على اللوحة للتحكم، أو استخدم الأسهم.'}

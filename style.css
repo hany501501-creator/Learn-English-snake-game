@@ -54,3 +54,59 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{padding-bottom:env
  .side>.muted{display:none}
 }
 @media (prefers-reduced-motion:reduce){.pad button{transition:none!important}}
+
+/* V19.3: Mobile First UX. Existing desktop/teacher styling is retained. */
+.questionCard{min-width:0}.gameControls{min-width:0}
+#focusExit{position:fixed;z-index:30;top:max(8px,env(safe-area-inset-top));left:10px;background:#163e70;color:white;border-color:white;min-height:42px;padding:6px 12px;font-size:.85rem;box-shadow:0 3px 12px #0004}
+#focusBtn{background:#dff5e9;border-color:#64b79b;color:#124f3c}
+@media(max-width:699px){
+ body{background:#edf8ff}main{padding:0 6px 18px}
+ .hero{height:55px;padding:5px 12px}.heroText{padding:4px 9px;border-radius:9px}.hero h1{font-size:1rem;margin:0}.hero p{display:none}.pill{display:none}
+ .tabs{margin:4px auto;gap:4px;padding:0 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tabs button{font-size:.7rem;min-width:0;min-height:39px;padding:4px 2px;border-radius:9px;overflow-wrap:anywhere}
+ .panel{padding:6px;margin-bottom:5px;border-radius:12px}
+ .welcome{gap:4px;padding:5px 8px}.welcome h2{font-size:.9rem;margin:0}.welcome p,.welcome #speakGuide{display:none}
+ .welcome .row{margin:3px 0}.welcome select{min-height:34px!important;padding:3px 6px;font-size:14px!important}
+ .stats{gap:3px}.stats span{font-size:.72rem;padding:4px 6px;border-radius:7px}
+ .tabletTip{padding:4px 7px;margin:3px 0;font-size:.73rem;line-height:1.25}
+ #lesson>h2,.steps{display:none}.modes{padding:4px;gap:4px;margin:3px 0}
+ .modes button{font-size:.75rem;padding:4px 6px;min-width:0;min-height:38px}.modes label{font-size:.75rem;gap:3px}
+ .modes input[type=range]{width:82px}
+ .playLayout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-areas:'question' 'board' 'controls';gap:5px!important;justify-items:stretch}
+ .playLayout[hidden]{display:none!important}
+ .gestureBadge{display:none!important}.side{display:contents}
+ .questionCard{grid-area:question;display:grid;grid-template-columns:58px minmax(0,1fr) auto;grid-template-rows:auto auto;gap:1px 7px;align-items:center;background:#fff7e7;border:1px solid #f2dba8;border-radius:11px;padding:5px 7px;text-align:right}
+ .questionCard .picture{grid-column:1;grid-row:1/span 2;font-size:2.1rem!important;min-height:48px!important;line-height:1.1;border-radius:8px}
+ .questionCard .arabic{grid-column:2;grid-row:1;font-size:.95rem;margin:0;min-width:0}
+ .questionCard .english{grid-column:2;grid-row:2;font-size:.88rem;min-height:18px;margin:0;text-align:right}
+ .questionCard .progress{grid-column:3;grid-row:1;font-size:.8rem;min-height:18px;margin:0;max-width:96px;overflow-wrap:anywhere}
+ .questionCard #hearts{grid-column:3;grid-row:2;margin:0;font-size:.85rem;white-space:nowrap}
+ .board{grid-area:board;width:min(100%,calc(100dvh - 310px))!important;min-width:0;max-width:calc(100vw - 20px)!important;justify-self:center;padding:5px;border-radius:12px;margin:0 auto}
+ .board canvas{border-radius:9px}.overlay{inset:5px;padding:8px}.overlay h2{font-size:1.1rem}.overlay p{font-size:.85rem}
+ .gameControls{grid-area:controls;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center;background:#fff8e8;border-radius:11px;padding:5px 7px}
+ .gameControls .feedback{grid-column:1/-1;min-height:0;margin:0;font-size:.78rem;line-height:1.2}
+ .gameControls>.row{grid-column:1;margin:0;gap:4px;justify-content:center}
+ .gameControls>.row button{flex:1 1 75px;min-width:0;min-height:39px;padding:4px 5px;font-size:.78rem;border-radius:9px}
+ .gameControls .pad{grid-column:2;grid-row:2/span 2;grid-template-columns:repeat(3,39px);grid-template-rows:repeat(2,39px);gap:2px;margin:0}
+ .gameControls .pad button{min-width:39px!important;min-height:39px!important;font-size:1.05rem;padding:1px;border-width:2px}
+ .gameControls>.muted{display:none}
+ .teacherGrid,.formGrid{grid-template-columns:1fr}
+}
+@media(max-width:699px) and (orientation:landscape){
+ .hero,.welcome,.tabletTip{display:none!important}.tabs{margin:2px auto}.tabs button{min-height:34px}
+ #lesson{padding:4px}.modes{margin:1px 0}
+ .playLayout{grid-template-columns:minmax(0,1.05fr) minmax(220px,.95fr)!important;grid-template-areas:'board question' 'board controls';gap:5px!important;align-items:start}
+ .board{width:min(100%,calc(100dvh - 105px))!important;max-width:100%!important}
+ .questionCard{grid-template-columns:43px 1fr auto;padding:3px}.questionCard .picture{font-size:1.6rem!important;min-height:40px!important}
+ .gameControls{grid-template-columns:1fr auto}.gameControls .pad{grid-template-columns:repeat(3,34px);grid-template-rows:repeat(2,34px)}
+ .gameControls .pad button{min-width:34px!important;min-height:34px!important}
+}
+@media(max-width:699px) and (max-height:650px) and (orientation:portrait){.board{width:min(100%,calc(100dvh - 265px))!important}.welcome,.tabletTip{display:none!important}}
+@media(max-width:699px){
+ body.focus-mode .hero,body.focus-mode .tabs,body.focus-mode .welcome,body.focus-mode .tabletTip,body.focus-mode #lesson>h2,body.focus-mode .steps,body.focus-mode .modes{display:none!important}
+ body.focus-mode main{padding:0 4px}body.focus-mode #lesson{border:0;box-shadow:none;margin:0;padding:4px}
+ body.focus-mode .board{width:min(calc(100vw - 12px),calc(100dvh - 245px))!important;max-width:100%!important}
+ body.focus-mode .questionCard{padding-left:130px}
+ body.focus-mode .gameControls{padding:4px}
+}
+@media(max-width:699px) and (orientation:landscape){body.focus-mode .board{width:min(100%,calc(100dvh - 25px))!important}body.focus-mode .questionCard{padding-left:100px}}
