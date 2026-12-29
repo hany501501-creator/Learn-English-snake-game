@@ -1,0 +1,6455 @@
+[
+  {
+    "id": "1-1",
+    "word": "cat",
+    "level": 0,
+    "en": "The cat is here.",
+    "ar": "الـقطة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 1
+  },
+  {
+    "id": "1-2",
+    "word": "cat",
+    "level": 1,
+    "en": "A cat can move.",
+    "ar": "يمكن للـقطة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 1
+  },
+  {
+    "id": "1-3",
+    "word": "cat",
+    "level": 2,
+    "en": "I like the cat.",
+    "ar": "أنا أحب الـقطة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 1
+  },
+  {
+    "id": "2-1",
+    "word": "apple",
+    "level": 0,
+    "en": "I like an apple.",
+    "ar": "أنا أحب تفاحة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 1
+  },
+  {
+    "id": "2-2",
+    "word": "apple",
+    "level": 1,
+    "en": "We have an apple at home.",
+    "ar": "لدينا تفاحة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 1
+  },
+  {
+    "id": "2-3",
+    "word": "apple",
+    "level": 2,
+    "en": "Please give me an apple.",
+    "ar": "من فضلك أعطني تفاحة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 1
+  },
+  {
+    "id": "3-1",
+    "word": "book",
+    "level": 0,
+    "en": "This is my book.",
+    "ar": "هذا هو كتاب الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 1
+  },
+  {
+    "id": "3-2",
+    "word": "book",
+    "level": 1,
+    "en": "I use my book at school.",
+    "ar": "أستخدم كتاب الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 1
+  },
+  {
+    "id": "3-3",
+    "word": "book",
+    "level": 2,
+    "en": "My book is ready.",
+    "ar": "كتاب الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 1
+  },
+  {
+    "id": "4-1",
+    "word": "house",
+    "level": 0,
+    "en": "Here is the house.",
+    "ar": "ها هو منزل.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 1
+  },
+  {
+    "id": "4-2",
+    "word": "house",
+    "level": 1,
+    "en": "The house is in our home.",
+    "ar": "يوجد منزل في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 1
+  },
+  {
+    "id": "4-3",
+    "word": "house",
+    "level": 2,
+    "en": "We need the house today.",
+    "ar": "نحتاج إلى منزل اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 1
+  },
+  {
+    "id": "5-1",
+    "word": "sun",
+    "level": 0,
+    "en": "Look at the sun.",
+    "ar": "انظر إلى شمس.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 1
+  },
+  {
+    "id": "5-2",
+    "word": "sun",
+    "level": 1,
+    "en": "The sun is beautiful.",
+    "ar": "شمس جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 1
+  },
+  {
+    "id": "5-3",
+    "word": "sun",
+    "level": 2,
+    "en": "We learn about the sun.",
+    "ar": "نتعلم عن شمس.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 1
+  },
+  {
+    "id": "6-1",
+    "word": "head",
+    "level": 0,
+    "en": "This is my head.",
+    "ar": "هذا هو رأس الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 1
+  },
+  {
+    "id": "6-2",
+    "word": "head",
+    "level": 1,
+    "en": "I can move my head.",
+    "ar": "أستطيع تحريك رأس الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 1
+  },
+  {
+    "id": "6-3",
+    "word": "head",
+    "level": 2,
+    "en": "I take care of my head.",
+    "ar": "أعتني بـرأس الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 1
+  },
+  {
+    "id": "7-1",
+    "word": "shirt",
+    "level": 0,
+    "en": "I have a shirt.",
+    "ar": "لدي قميص.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 1
+  },
+  {
+    "id": "7-2",
+    "word": "shirt",
+    "level": 1,
+    "en": "My shirt is clean.",
+    "ar": "قميص الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 1
+  },
+  {
+    "id": "7-3",
+    "word": "shirt",
+    "level": 2,
+    "en": "I put on my shirt.",
+    "ar": "أرتدي قميص الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 1
+  },
+  {
+    "id": "8-1",
+    "word": "mother",
+    "level": 0,
+    "en": "My mother is kind.",
+    "ar": "أم لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 1
+  },
+  {
+    "id": "8-2",
+    "word": "mother",
+    "level": 1,
+    "en": "I talk to my mother.",
+    "ar": "أتحدث إلى أم.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 1
+  },
+  {
+    "id": "8-3",
+    "word": "mother",
+    "level": 2,
+    "en": "I help my mother at home.",
+    "ar": "أساعد أم في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 1
+  },
+  {
+    "id": "9-1",
+    "word": "park",
+    "level": 0,
+    "en": "This is the park.",
+    "ar": "هذا هو منتزه.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 1
+  },
+  {
+    "id": "9-2",
+    "word": "park",
+    "level": 1,
+    "en": "We go to the park.",
+    "ar": "نذهب إلى منتزه.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 1
+  },
+  {
+    "id": "9-3",
+    "word": "park",
+    "level": 2,
+    "en": "I like the park.",
+    "ar": "أنا أحب منتزه.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 1
+  },
+  {
+    "id": "10-1",
+    "word": "run",
+    "level": 0,
+    "en": "I can run.",
+    "ar": "أستطيع أن أجري.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 1
+  },
+  {
+    "id": "10-2",
+    "word": "run",
+    "level": 1,
+    "en": "We run at school.",
+    "ar": "نحن نجري في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 1
+  },
+  {
+    "id": "10-3",
+    "word": "run",
+    "level": 2,
+    "en": "I want to run today.",
+    "ar": "أريد أن أجري اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 1
+  },
+  {
+    "id": "11-1",
+    "word": "happy",
+    "level": 0,
+    "en": "I feel happy.",
+    "ar": "أشعر بأنني سعيد.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 1
+  },
+  {
+    "id": "11-2",
+    "word": "happy",
+    "level": 1,
+    "en": "The child looks happy.",
+    "ar": "يبدو الطفل سعيد.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 1
+  },
+  {
+    "id": "11-3",
+    "word": "happy",
+    "level": 2,
+    "en": "It is good to be happy.",
+    "ar": "من الجيد أن تكون سعيد.",
+    "rule": "نستخدم to be قبل الصفة.",
+    "unit": 1
+  },
+  {
+    "id": "12-1",
+    "word": "red",
+    "level": 0,
+    "en": "My bag is red.",
+    "ar": "حقيبتي لونها أحمر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 1
+  },
+  {
+    "id": "12-2",
+    "word": "red",
+    "level": 1,
+    "en": "I like the color red.",
+    "ar": "أحب اللون أحمر.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 1
+  },
+  {
+    "id": "12-3",
+    "word": "red",
+    "level": 2,
+    "en": "The balloon is red.",
+    "ar": "البالون لونه أحمر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 1
+  },
+  {
+    "id": "13-1",
+    "word": "dog",
+    "level": 0,
+    "en": "The dog is here.",
+    "ar": "الـكلب هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 1
+  },
+  {
+    "id": "13-2",
+    "word": "dog",
+    "level": 1,
+    "en": "A dog can move.",
+    "ar": "يمكن للـكلب أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 1
+  },
+  {
+    "id": "13-3",
+    "word": "dog",
+    "level": 2,
+    "en": "I like the dog.",
+    "ar": "أنا أحب الـكلب.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 1
+  },
+  {
+    "id": "14-1",
+    "word": "banana",
+    "level": 0,
+    "en": "I like a banana.",
+    "ar": "أنا أحب موزة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 1
+  },
+  {
+    "id": "14-2",
+    "word": "banana",
+    "level": 1,
+    "en": "We have a banana at home.",
+    "ar": "لدينا موزة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 1
+  },
+  {
+    "id": "14-3",
+    "word": "banana",
+    "level": 2,
+    "en": "Please give me a banana.",
+    "ar": "من فضلك أعطني موزة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 1
+  },
+  {
+    "id": "15-1",
+    "word": "pen",
+    "level": 0,
+    "en": "This is my pen.",
+    "ar": "هذا هو قلم حبر الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 1
+  },
+  {
+    "id": "15-2",
+    "word": "pen",
+    "level": 1,
+    "en": "I use my pen at school.",
+    "ar": "أستخدم قلم حبر الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 1
+  },
+  {
+    "id": "15-3",
+    "word": "pen",
+    "level": 2,
+    "en": "My pen is ready.",
+    "ar": "قلم حبر الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 1
+  },
+  {
+    "id": "16-1",
+    "word": "door",
+    "level": 0,
+    "en": "Here is the door.",
+    "ar": "ها هو باب.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 1
+  },
+  {
+    "id": "16-2",
+    "word": "door",
+    "level": 1,
+    "en": "The door is in our home.",
+    "ar": "يوجد باب في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 1
+  },
+  {
+    "id": "16-3",
+    "word": "door",
+    "level": 2,
+    "en": "We need the door today.",
+    "ar": "نحتاج إلى باب اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 1
+  },
+  {
+    "id": "17-1",
+    "word": "moon",
+    "level": 0,
+    "en": "Look at the moon.",
+    "ar": "انظر إلى قمر.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 1
+  },
+  {
+    "id": "17-2",
+    "word": "moon",
+    "level": 1,
+    "en": "The moon is beautiful.",
+    "ar": "قمر جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 1
+  },
+  {
+    "id": "17-3",
+    "word": "moon",
+    "level": 2,
+    "en": "We learn about the moon.",
+    "ar": "نتعلم عن قمر.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 1
+  },
+  {
+    "id": "18-1",
+    "word": "hair",
+    "level": 0,
+    "en": "This is my hair.",
+    "ar": "هذا هو شعر الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 1
+  },
+  {
+    "id": "18-2",
+    "word": "hair",
+    "level": 1,
+    "en": "I can move my hair.",
+    "ar": "أستطيع تحريك شعر الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 1
+  },
+  {
+    "id": "18-3",
+    "word": "hair",
+    "level": 2,
+    "en": "I take care of my hair.",
+    "ar": "أعتني بـشعر الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 1
+  },
+  {
+    "id": "19-1",
+    "word": "dress",
+    "level": 0,
+    "en": "I have a dress.",
+    "ar": "لدي فستان.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 1
+  },
+  {
+    "id": "19-2",
+    "word": "dress",
+    "level": 1,
+    "en": "My dress is clean.",
+    "ar": "فستان الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 1
+  },
+  {
+    "id": "19-3",
+    "word": "dress",
+    "level": 2,
+    "en": "I put on my dress.",
+    "ar": "أرتدي فستان الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 1
+  },
+  {
+    "id": "20-1",
+    "word": "father",
+    "level": 0,
+    "en": "My father is kind.",
+    "ar": "أب لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 1
+  },
+  {
+    "id": "20-2",
+    "word": "father",
+    "level": 1,
+    "en": "I talk to my father.",
+    "ar": "أتحدث إلى أب.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 1
+  },
+  {
+    "id": "20-3",
+    "word": "father",
+    "level": 2,
+    "en": "I help my father at home.",
+    "ar": "أساعد أب في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 1
+  },
+  {
+    "id": "21-1",
+    "word": "shop",
+    "level": 0,
+    "en": "This is the shop.",
+    "ar": "هذا هو متجر.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 2
+  },
+  {
+    "id": "21-2",
+    "word": "shop",
+    "level": 1,
+    "en": "We go to the shop.",
+    "ar": "نذهب إلى متجر.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 2
+  },
+  {
+    "id": "21-3",
+    "word": "shop",
+    "level": 2,
+    "en": "I like the shop.",
+    "ar": "أنا أحب متجر.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 2
+  },
+  {
+    "id": "22-1",
+    "word": "walk",
+    "level": 0,
+    "en": "I can walk.",
+    "ar": "أستطيع أن أمشي.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 2
+  },
+  {
+    "id": "22-2",
+    "word": "walk",
+    "level": 1,
+    "en": "We walk at school.",
+    "ar": "نحن نمشي في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 2
+  },
+  {
+    "id": "22-3",
+    "word": "walk",
+    "level": 2,
+    "en": "I want to walk today.",
+    "ar": "أريد أن أمشي اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 2
+  },
+  {
+    "id": "23-1",
+    "word": "sad",
+    "level": 0,
+    "en": "I feel sad.",
+    "ar": "أشعر بأنني حزين.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 2
+  },
+  {
+    "id": "23-2",
+    "word": "sad",
+    "level": 1,
+    "en": "The child looks sad.",
+    "ar": "يبدو الطفل حزين.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 2
+  },
+  {
+    "id": "23-3",
+    "word": "sad",
+    "level": 2,
+    "en": "The story says \"sad\".",
+    "ar": "تذكر القصة كلمة حزين.",
+    "rule": "علامتا الاقتباس تحددان كلمة من النص.",
+    "unit": 2
+  },
+  {
+    "id": "24-1",
+    "word": "blue",
+    "level": 0,
+    "en": "My bag is blue.",
+    "ar": "حقيبتي لونها أزرق.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 2
+  },
+  {
+    "id": "24-2",
+    "word": "blue",
+    "level": 1,
+    "en": "I like the color blue.",
+    "ar": "أحب اللون أزرق.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 2
+  },
+  {
+    "id": "24-3",
+    "word": "blue",
+    "level": 2,
+    "en": "The balloon is blue.",
+    "ar": "البالون لونه أزرق.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 2
+  },
+  {
+    "id": "25-1",
+    "word": "bird",
+    "level": 0,
+    "en": "The bird is here.",
+    "ar": "الـطائر هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 2
+  },
+  {
+    "id": "25-2",
+    "word": "bird",
+    "level": 1,
+    "en": "A bird can move.",
+    "ar": "يمكن للـطائر أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 2
+  },
+  {
+    "id": "25-3",
+    "word": "bird",
+    "level": 2,
+    "en": "I like the bird.",
+    "ar": "أنا أحب الـطائر.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 2
+  },
+  {
+    "id": "26-1",
+    "word": "orange",
+    "level": 0,
+    "en": "I like an orange.",
+    "ar": "أنا أحب برتقالة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 2
+  },
+  {
+    "id": "26-2",
+    "word": "orange",
+    "level": 1,
+    "en": "We have an orange at home.",
+    "ar": "لدينا برتقالة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 2
+  },
+  {
+    "id": "26-3",
+    "word": "orange",
+    "level": 2,
+    "en": "Please give me an orange.",
+    "ar": "من فضلك أعطني برتقالة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 2
+  },
+  {
+    "id": "27-1",
+    "word": "pencil",
+    "level": 0,
+    "en": "This is my pencil.",
+    "ar": "هذا هو قلم رصاص الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 2
+  },
+  {
+    "id": "27-2",
+    "word": "pencil",
+    "level": 1,
+    "en": "I use my pencil at school.",
+    "ar": "أستخدم قلم رصاص الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 2
+  },
+  {
+    "id": "27-3",
+    "word": "pencil",
+    "level": 2,
+    "en": "My pencil is ready.",
+    "ar": "قلم رصاص الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 2
+  },
+  {
+    "id": "28-1",
+    "word": "window",
+    "level": 0,
+    "en": "Here is the window.",
+    "ar": "ها هو نافذة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 2
+  },
+  {
+    "id": "28-2",
+    "word": "window",
+    "level": 1,
+    "en": "The window is in our home.",
+    "ar": "يوجد نافذة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 2
+  },
+  {
+    "id": "28-3",
+    "word": "window",
+    "level": 2,
+    "en": "We need the window today.",
+    "ar": "نحتاج إلى نافذة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 2
+  },
+  {
+    "id": "29-1",
+    "word": "star",
+    "level": 0,
+    "en": "Look at the star.",
+    "ar": "انظر إلى نجمة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 2
+  },
+  {
+    "id": "29-2",
+    "word": "star",
+    "level": 1,
+    "en": "The star is beautiful.",
+    "ar": "نجمة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 2
+  },
+  {
+    "id": "29-3",
+    "word": "star",
+    "level": 2,
+    "en": "We learn about the star.",
+    "ar": "نتعلم عن نجمة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 2
+  },
+  {
+    "id": "30-1",
+    "word": "eye",
+    "level": 0,
+    "en": "This is my eye.",
+    "ar": "هذا هو عين الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 2
+  },
+  {
+    "id": "30-2",
+    "word": "eye",
+    "level": 1,
+    "en": "I can move my eye.",
+    "ar": "أستطيع تحريك عين الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 2
+  },
+  {
+    "id": "30-3",
+    "word": "eye",
+    "level": 2,
+    "en": "I take care of my eye.",
+    "ar": "أعتني بـعين الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 2
+  },
+  {
+    "id": "31-1",
+    "word": "skirt",
+    "level": 0,
+    "en": "I have a skirt.",
+    "ar": "لدي تنورة.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 2
+  },
+  {
+    "id": "31-2",
+    "word": "skirt",
+    "level": 1,
+    "en": "My skirt is clean.",
+    "ar": "تنورة الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 2
+  },
+  {
+    "id": "31-3",
+    "word": "skirt",
+    "level": 2,
+    "en": "I put on my skirt.",
+    "ar": "أرتدي تنورة الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 2
+  },
+  {
+    "id": "32-1",
+    "word": "sister",
+    "level": 0,
+    "en": "My sister is kind.",
+    "ar": "أخت لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 2
+  },
+  {
+    "id": "32-2",
+    "word": "sister",
+    "level": 1,
+    "en": "I talk to my sister.",
+    "ar": "أتحدث إلى أخت.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 2
+  },
+  {
+    "id": "32-3",
+    "word": "sister",
+    "level": 2,
+    "en": "I help my sister at home.",
+    "ar": "أساعد أخت في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 2
+  },
+  {
+    "id": "33-1",
+    "word": "market",
+    "level": 0,
+    "en": "This is the market.",
+    "ar": "هذا هو سوق.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 2
+  },
+  {
+    "id": "33-2",
+    "word": "market",
+    "level": 1,
+    "en": "We go to the market.",
+    "ar": "نذهب إلى سوق.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 2
+  },
+  {
+    "id": "33-3",
+    "word": "market",
+    "level": 2,
+    "en": "I like the market.",
+    "ar": "أنا أحب سوق.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 2
+  },
+  {
+    "id": "34-1",
+    "word": "jump",
+    "level": 0,
+    "en": "I can jump.",
+    "ar": "أستطيع أن أقفز.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 2
+  },
+  {
+    "id": "34-2",
+    "word": "jump",
+    "level": 1,
+    "en": "We jump at school.",
+    "ar": "نحن نقفز في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 2
+  },
+  {
+    "id": "34-3",
+    "word": "jump",
+    "level": 2,
+    "en": "I want to jump today.",
+    "ar": "أريد أن أقفز اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 2
+  },
+  {
+    "id": "35-1",
+    "word": "big",
+    "level": 0,
+    "en": "The elephant is big.",
+    "ar": "الفيل كبير.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 2
+  },
+  {
+    "id": "35-2",
+    "word": "big",
+    "level": 1,
+    "en": "My school bag is big.",
+    "ar": "حقيبتي المدرسية كبيرة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 2
+  },
+  {
+    "id": "35-3",
+    "word": "big",
+    "level": 2,
+    "en": "The tree looks big.",
+    "ar": "تبدو الشجرة كبيرة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 2
+  },
+  {
+    "id": "36-1",
+    "word": "green",
+    "level": 0,
+    "en": "My bag is green.",
+    "ar": "حقيبتي لونها أخضر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 2
+  },
+  {
+    "id": "36-2",
+    "word": "green",
+    "level": 1,
+    "en": "I like the color green.",
+    "ar": "أحب اللون أخضر.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 2
+  },
+  {
+    "id": "36-3",
+    "word": "green",
+    "level": 2,
+    "en": "The balloon is green.",
+    "ar": "البالون لونه أخضر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 2
+  },
+  {
+    "id": "37-1",
+    "word": "fish",
+    "level": 0,
+    "en": "The fish is here.",
+    "ar": "الـسمكة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 2
+  },
+  {
+    "id": "37-2",
+    "word": "fish",
+    "level": 1,
+    "en": "A fish can move.",
+    "ar": "يمكن للـسمكة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 2
+  },
+  {
+    "id": "37-3",
+    "word": "fish",
+    "level": 2,
+    "en": "I like the fish.",
+    "ar": "أنا أحب الـسمكة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 2
+  },
+  {
+    "id": "38-1",
+    "word": "grapes",
+    "level": 0,
+    "en": "I like grapes.",
+    "ar": "أنا أحب عنب.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 2
+  },
+  {
+    "id": "38-2",
+    "word": "grapes",
+    "level": 1,
+    "en": "We have grapes at home.",
+    "ar": "لدينا عنب في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 2
+  },
+  {
+    "id": "38-3",
+    "word": "grapes",
+    "level": 2,
+    "en": "Please give me grapes.",
+    "ar": "من فضلك أعطني عنب.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 2
+  },
+  {
+    "id": "39-1",
+    "word": "eraser",
+    "level": 0,
+    "en": "This is my eraser.",
+    "ar": "هذا هو ممحاة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 2
+  },
+  {
+    "id": "39-2",
+    "word": "eraser",
+    "level": 1,
+    "en": "I use my eraser at school.",
+    "ar": "أستخدم ممحاة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 2
+  },
+  {
+    "id": "39-3",
+    "word": "eraser",
+    "level": 2,
+    "en": "My eraser is ready.",
+    "ar": "ممحاة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 2
+  },
+  {
+    "id": "40-1",
+    "word": "bed",
+    "level": 0,
+    "en": "Here is the bed.",
+    "ar": "ها هو سرير.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 2
+  },
+  {
+    "id": "40-2",
+    "word": "bed",
+    "level": 1,
+    "en": "The bed is in our home.",
+    "ar": "يوجد سرير في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 2
+  },
+  {
+    "id": "40-3",
+    "word": "bed",
+    "level": 2,
+    "en": "We need the bed today.",
+    "ar": "نحتاج إلى سرير اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 2
+  },
+  {
+    "id": "41-1",
+    "word": "sky",
+    "level": 0,
+    "en": "Look at the sky.",
+    "ar": "انظر إلى سماء.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 3
+  },
+  {
+    "id": "41-2",
+    "word": "sky",
+    "level": 1,
+    "en": "The sky is beautiful.",
+    "ar": "سماء جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "41-3",
+    "word": "sky",
+    "level": 2,
+    "en": "We learn about the sky.",
+    "ar": "نتعلم عن سماء.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 3
+  },
+  {
+    "id": "42-1",
+    "word": "ear",
+    "level": 0,
+    "en": "This is my ear.",
+    "ar": "هذا هو أذن الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 3
+  },
+  {
+    "id": "42-2",
+    "word": "ear",
+    "level": 1,
+    "en": "I can move my ear.",
+    "ar": "أستطيع تحريك أذن الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 3
+  },
+  {
+    "id": "42-3",
+    "word": "ear",
+    "level": 2,
+    "en": "I take care of my ear.",
+    "ar": "أعتني بـأذن الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 3
+  },
+  {
+    "id": "43-1",
+    "word": "trousers",
+    "level": 0,
+    "en": "I have my trousers.",
+    "ar": "لدي بنطال.",
+    "rule": "have للتعبير عن الملكية.",
+    "unit": 3
+  },
+  {
+    "id": "43-2",
+    "word": "trousers",
+    "level": 1,
+    "en": "My trousers are clean.",
+    "ar": "بنطال الخاص بي نظيف.",
+    "rule": "نستخدم are مع الجمع.",
+    "unit": 3
+  },
+  {
+    "id": "43-3",
+    "word": "trousers",
+    "level": 2,
+    "en": "I put on my trousers.",
+    "ar": "أرتدي بنطال الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 3
+  },
+  {
+    "id": "44-1",
+    "word": "brother",
+    "level": 0,
+    "en": "My brother is kind.",
+    "ar": "أخ لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 3
+  },
+  {
+    "id": "44-2",
+    "word": "brother",
+    "level": 1,
+    "en": "I talk to my brother.",
+    "ar": "أتحدث إلى أخ.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 3
+  },
+  {
+    "id": "44-3",
+    "word": "brother",
+    "level": 2,
+    "en": "I help my brother at home.",
+    "ar": "أساعد أخ في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 3
+  },
+  {
+    "id": "45-1",
+    "word": "hospital",
+    "level": 0,
+    "en": "This is the hospital.",
+    "ar": "هذا هو مستشفى.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 3
+  },
+  {
+    "id": "45-2",
+    "word": "hospital",
+    "level": 1,
+    "en": "We go to the hospital.",
+    "ar": "نذهب إلى مستشفى.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 3
+  },
+  {
+    "id": "45-3",
+    "word": "hospital",
+    "level": 2,
+    "en": "I like the hospital.",
+    "ar": "أنا أحب مستشفى.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 3
+  },
+  {
+    "id": "46-1",
+    "word": "swim",
+    "level": 0,
+    "en": "I can swim.",
+    "ar": "أستطيع أن أسبح.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 3
+  },
+  {
+    "id": "46-2",
+    "word": "swim",
+    "level": 1,
+    "en": "We swim at school.",
+    "ar": "نحن نسبح في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 3
+  },
+  {
+    "id": "46-3",
+    "word": "swim",
+    "level": 2,
+    "en": "I want to swim today.",
+    "ar": "أريد أن أسبح اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 3
+  },
+  {
+    "id": "47-1",
+    "word": "small",
+    "level": 0,
+    "en": "The ant is small.",
+    "ar": "النملة صغيرة.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 3
+  },
+  {
+    "id": "47-2",
+    "word": "small",
+    "level": 1,
+    "en": "My pencil is small.",
+    "ar": "قلم الرصاص الخاص بي صغير.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 3
+  },
+  {
+    "id": "47-3",
+    "word": "small",
+    "level": 2,
+    "en": "The cat looks small.",
+    "ar": "تبدو القطة صغيرة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 3
+  },
+  {
+    "id": "48-1",
+    "word": "yellow",
+    "level": 0,
+    "en": "My bag is yellow.",
+    "ar": "حقيبتي لونها أصفر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "48-2",
+    "word": "yellow",
+    "level": 1,
+    "en": "I like the color yellow.",
+    "ar": "أحب اللون أصفر.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 3
+  },
+  {
+    "id": "48-3",
+    "word": "yellow",
+    "level": 2,
+    "en": "The balloon is yellow.",
+    "ar": "البالون لونه أصفر.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "49-1",
+    "word": "lion",
+    "level": 0,
+    "en": "The lion is here.",
+    "ar": "الـأسد هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 3
+  },
+  {
+    "id": "49-2",
+    "word": "lion",
+    "level": 1,
+    "en": "A lion can move.",
+    "ar": "يمكن للـأسد أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 3
+  },
+  {
+    "id": "49-3",
+    "word": "lion",
+    "level": 2,
+    "en": "I like the lion.",
+    "ar": "أنا أحب الـأسد.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 3
+  },
+  {
+    "id": "50-1",
+    "word": "strawberry",
+    "level": 0,
+    "en": "I like a strawberry.",
+    "ar": "أنا أحب فراولة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 3
+  },
+  {
+    "id": "50-2",
+    "word": "strawberry",
+    "level": 1,
+    "en": "We have a strawberry at home.",
+    "ar": "لدينا فراولة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 3
+  },
+  {
+    "id": "50-3",
+    "word": "strawberry",
+    "level": 2,
+    "en": "Please give me a strawberry.",
+    "ar": "من فضلك أعطني فراولة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 3
+  },
+  {
+    "id": "51-1",
+    "word": "ruler",
+    "level": 0,
+    "en": "This is my ruler.",
+    "ar": "هذا هو مسطرة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 3
+  },
+  {
+    "id": "51-2",
+    "word": "ruler",
+    "level": 1,
+    "en": "I use my ruler at school.",
+    "ar": "أستخدم مسطرة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 3
+  },
+  {
+    "id": "51-3",
+    "word": "ruler",
+    "level": 2,
+    "en": "My ruler is ready.",
+    "ar": "مسطرة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 3
+  },
+  {
+    "id": "52-1",
+    "word": "pillow",
+    "level": 0,
+    "en": "Here is the pillow.",
+    "ar": "ها هو وسادة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 3
+  },
+  {
+    "id": "52-2",
+    "word": "pillow",
+    "level": 1,
+    "en": "The pillow is in our home.",
+    "ar": "يوجد وسادة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 3
+  },
+  {
+    "id": "52-3",
+    "word": "pillow",
+    "level": 2,
+    "en": "We need the pillow today.",
+    "ar": "نحتاج إلى وسادة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 3
+  },
+  {
+    "id": "53-1",
+    "word": "cloud",
+    "level": 0,
+    "en": "Look at the cloud.",
+    "ar": "انظر إلى سحابة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 3
+  },
+  {
+    "id": "53-2",
+    "word": "cloud",
+    "level": 1,
+    "en": "The cloud is beautiful.",
+    "ar": "سحابة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "53-3",
+    "word": "cloud",
+    "level": 2,
+    "en": "We learn about the cloud.",
+    "ar": "نتعلم عن سحابة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 3
+  },
+  {
+    "id": "54-1",
+    "word": "nose",
+    "level": 0,
+    "en": "This is my nose.",
+    "ar": "هذا هو أنف الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 3
+  },
+  {
+    "id": "54-2",
+    "word": "nose",
+    "level": 1,
+    "en": "I can move my nose.",
+    "ar": "أستطيع تحريك أنف الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 3
+  },
+  {
+    "id": "54-3",
+    "word": "nose",
+    "level": 2,
+    "en": "I take care of my nose.",
+    "ar": "أعتني بـأنف الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 3
+  },
+  {
+    "id": "55-1",
+    "word": "jeans",
+    "level": 0,
+    "en": "I have my jeans.",
+    "ar": "لدي جينز.",
+    "rule": "have للتعبير عن الملكية.",
+    "unit": 3
+  },
+  {
+    "id": "55-2",
+    "word": "jeans",
+    "level": 1,
+    "en": "My jeans are clean.",
+    "ar": "جينز الخاص بي نظيف.",
+    "rule": "نستخدم are مع الجمع.",
+    "unit": 3
+  },
+  {
+    "id": "55-3",
+    "word": "jeans",
+    "level": 2,
+    "en": "I put on my jeans.",
+    "ar": "أرتدي جينز الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 3
+  },
+  {
+    "id": "56-1",
+    "word": "baby",
+    "level": 0,
+    "en": "My baby is kind.",
+    "ar": "طفل رضيع لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 3
+  },
+  {
+    "id": "56-2",
+    "word": "baby",
+    "level": 1,
+    "en": "I talk to my baby.",
+    "ar": "أتحدث إلى طفل رضيع.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 3
+  },
+  {
+    "id": "56-3",
+    "word": "baby",
+    "level": 2,
+    "en": "I help my baby at home.",
+    "ar": "أساعد طفل رضيع في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 3
+  },
+  {
+    "id": "57-1",
+    "word": "zoo",
+    "level": 0,
+    "en": "This is the zoo.",
+    "ar": "هذا هو حديقة حيوان.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 3
+  },
+  {
+    "id": "57-2",
+    "word": "zoo",
+    "level": 1,
+    "en": "We go to the zoo.",
+    "ar": "نذهب إلى حديقة حيوان.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 3
+  },
+  {
+    "id": "57-3",
+    "word": "zoo",
+    "level": 2,
+    "en": "I like the zoo.",
+    "ar": "أنا أحب حديقة حيوان.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 3
+  },
+  {
+    "id": "58-1",
+    "word": "read",
+    "level": 0,
+    "en": "I can read.",
+    "ar": "أستطيع أن أقرأ.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 3
+  },
+  {
+    "id": "58-2",
+    "word": "read",
+    "level": 1,
+    "en": "We read at school.",
+    "ar": "نحن نقرأ في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 3
+  },
+  {
+    "id": "58-3",
+    "word": "read",
+    "level": 2,
+    "en": "I want to read today.",
+    "ar": "أريد أن أقرأ اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 3
+  },
+  {
+    "id": "59-1",
+    "word": "fast",
+    "level": 0,
+    "en": "The car is fast.",
+    "ar": "السيارة سريعة.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 3
+  },
+  {
+    "id": "59-2",
+    "word": "fast",
+    "level": 1,
+    "en": "A horse can run fast.",
+    "ar": "يستطيع الحصان الجري بسرعة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 3
+  },
+  {
+    "id": "59-3",
+    "word": "fast",
+    "level": 2,
+    "en": "My bike is fast.",
+    "ar": "دراجتي سريعة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 3
+  },
+  {
+    "id": "60-1",
+    "word": "gold",
+    "level": 0,
+    "en": "My bag is gold.",
+    "ar": "حقيبتي لونها ذهبي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "60-2",
+    "word": "gold",
+    "level": 1,
+    "en": "I like the color gold.",
+    "ar": "أحب اللون ذهبي.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 3
+  },
+  {
+    "id": "60-3",
+    "word": "gold",
+    "level": 2,
+    "en": "The balloon is gold.",
+    "ar": "البالون لونه ذهبي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 3
+  },
+  {
+    "id": "61-1",
+    "word": "tiger",
+    "level": 0,
+    "en": "The tiger is here.",
+    "ar": "الـنمر هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 4
+  },
+  {
+    "id": "61-2",
+    "word": "tiger",
+    "level": 1,
+    "en": "A tiger can move.",
+    "ar": "يمكن للـنمر أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 4
+  },
+  {
+    "id": "61-3",
+    "word": "tiger",
+    "level": 2,
+    "en": "I like the tiger.",
+    "ar": "أنا أحب الـنمر.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 4
+  },
+  {
+    "id": "62-1",
+    "word": "watermelon",
+    "level": 0,
+    "en": "I like a watermelon.",
+    "ar": "أنا أحب بطيخ.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 4
+  },
+  {
+    "id": "62-2",
+    "word": "watermelon",
+    "level": 1,
+    "en": "We have a watermelon at home.",
+    "ar": "لدينا بطيخ في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "62-3",
+    "word": "watermelon",
+    "level": 2,
+    "en": "Please give me a watermelon.",
+    "ar": "من فضلك أعطني بطيخ.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 4
+  },
+  {
+    "id": "63-1",
+    "word": "bag",
+    "level": 0,
+    "en": "This is my bag.",
+    "ar": "هذا هو حقيبة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "63-2",
+    "word": "bag",
+    "level": 1,
+    "en": "I use my bag at school.",
+    "ar": "أستخدم حقيبة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 4
+  },
+  {
+    "id": "63-3",
+    "word": "bag",
+    "level": 2,
+    "en": "My bag is ready.",
+    "ar": "حقيبة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 4
+  },
+  {
+    "id": "64-1",
+    "word": "blanket",
+    "level": 0,
+    "en": "Here is the blanket.",
+    "ar": "ها هو بطانية.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 4
+  },
+  {
+    "id": "64-2",
+    "word": "blanket",
+    "level": 1,
+    "en": "The blanket is in our home.",
+    "ar": "يوجد بطانية في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 4
+  },
+  {
+    "id": "64-3",
+    "word": "blanket",
+    "level": 2,
+    "en": "We need the blanket today.",
+    "ar": "نحتاج إلى بطانية اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 4
+  },
+  {
+    "id": "65-1",
+    "word": "rain",
+    "level": 0,
+    "en": "Look at the rain.",
+    "ar": "انظر إلى مطر.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 4
+  },
+  {
+    "id": "65-2",
+    "word": "rain",
+    "level": 1,
+    "en": "The rain is beautiful.",
+    "ar": "مطر جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 4
+  },
+  {
+    "id": "65-3",
+    "word": "rain",
+    "level": 2,
+    "en": "We learn about the rain.",
+    "ar": "نتعلم عن مطر.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 4
+  },
+  {
+    "id": "66-1",
+    "word": "mouth",
+    "level": 0,
+    "en": "This is my mouth.",
+    "ar": "هذا هو فم الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 4
+  },
+  {
+    "id": "66-2",
+    "word": "mouth",
+    "level": 1,
+    "en": "I can move my mouth.",
+    "ar": "أستطيع تحريك فم الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 4
+  },
+  {
+    "id": "66-3",
+    "word": "mouth",
+    "level": 2,
+    "en": "I take care of my mouth.",
+    "ar": "أعتني بـفم الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 4
+  },
+  {
+    "id": "67-1",
+    "word": "shoes",
+    "level": 0,
+    "en": "I have my shoes.",
+    "ar": "لدي حذاء.",
+    "rule": "have للتعبير عن الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "67-2",
+    "word": "shoes",
+    "level": 1,
+    "en": "My shoes are clean.",
+    "ar": "حذاء الخاص بي نظيف.",
+    "rule": "نستخدم are مع الجمع.",
+    "unit": 4
+  },
+  {
+    "id": "67-3",
+    "word": "shoes",
+    "level": 2,
+    "en": "I put on my shoes.",
+    "ar": "أرتدي حذاء الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 4
+  },
+  {
+    "id": "68-1",
+    "word": "grandmother",
+    "level": 0,
+    "en": "My grandmother is kind.",
+    "ar": "جدة لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 4
+  },
+  {
+    "id": "68-2",
+    "word": "grandmother",
+    "level": 1,
+    "en": "I talk to my grandmother.",
+    "ar": "أتحدث إلى جدة.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 4
+  },
+  {
+    "id": "68-3",
+    "word": "grandmother",
+    "level": 2,
+    "en": "I help my grandmother at home.",
+    "ar": "أساعد جدة في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 4
+  },
+  {
+    "id": "69-1",
+    "word": "museum",
+    "level": 0,
+    "en": "This is the museum.",
+    "ar": "هذا هو متحف.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 4
+  },
+  {
+    "id": "69-2",
+    "word": "museum",
+    "level": 1,
+    "en": "We go to the museum.",
+    "ar": "نذهب إلى متحف.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 4
+  },
+  {
+    "id": "69-3",
+    "word": "museum",
+    "level": 2,
+    "en": "I like the museum.",
+    "ar": "أنا أحب متحف.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 4
+  },
+  {
+    "id": "70-1",
+    "word": "write",
+    "level": 0,
+    "en": "I can write.",
+    "ar": "أستطيع أن أكتب.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 4
+  },
+  {
+    "id": "70-2",
+    "word": "write",
+    "level": 1,
+    "en": "We write at school.",
+    "ar": "نحن نكتب في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 4
+  },
+  {
+    "id": "70-3",
+    "word": "write",
+    "level": 2,
+    "en": "I want to write today.",
+    "ar": "أريد أن أكتب اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 4
+  },
+  {
+    "id": "71-1",
+    "word": "slow",
+    "level": 0,
+    "en": "The turtle is slow.",
+    "ar": "السلحفاة بطيئة.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 4
+  },
+  {
+    "id": "71-2",
+    "word": "slow",
+    "level": 1,
+    "en": "The snail moves slowly.",
+    "ar": "يتحرك الحلزون ببطء.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 4
+  },
+  {
+    "id": "71-3",
+    "word": "slow",
+    "level": 2,
+    "en": "The bus is slow today.",
+    "ar": "الحافلة بطيئة اليوم.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 4
+  },
+  {
+    "id": "72-1",
+    "word": "purple",
+    "level": 0,
+    "en": "My bag is purple.",
+    "ar": "حقيبتي لونها بنفسجي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 4
+  },
+  {
+    "id": "72-2",
+    "word": "purple",
+    "level": 1,
+    "en": "I like the color purple.",
+    "ar": "أحب اللون بنفسجي.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 4
+  },
+  {
+    "id": "72-3",
+    "word": "purple",
+    "level": 2,
+    "en": "The balloon is purple.",
+    "ar": "البالون لونه بنفسجي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 4
+  },
+  {
+    "id": "73-1",
+    "word": "elephant",
+    "level": 0,
+    "en": "The elephant is here.",
+    "ar": "الـفيل هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 4
+  },
+  {
+    "id": "73-2",
+    "word": "elephant",
+    "level": 1,
+    "en": "An elephant can move.",
+    "ar": "يمكن للـفيل أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 4
+  },
+  {
+    "id": "73-3",
+    "word": "elephant",
+    "level": 2,
+    "en": "I like the elephant.",
+    "ar": "أنا أحب الـفيل.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 4
+  },
+  {
+    "id": "74-1",
+    "word": "mango",
+    "level": 0,
+    "en": "I like a mango.",
+    "ar": "أنا أحب مانجو.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 4
+  },
+  {
+    "id": "74-2",
+    "word": "mango",
+    "level": 1,
+    "en": "We have a mango at home.",
+    "ar": "لدينا مانجو في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "74-3",
+    "word": "mango",
+    "level": 2,
+    "en": "Please give me a mango.",
+    "ar": "من فضلك أعطني مانجو.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 4
+  },
+  {
+    "id": "75-1",
+    "word": "desk",
+    "level": 0,
+    "en": "This is my desk.",
+    "ar": "هذا هو مكتب الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "75-2",
+    "word": "desk",
+    "level": 1,
+    "en": "I use my desk at school.",
+    "ar": "أستخدم مكتب الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 4
+  },
+  {
+    "id": "75-3",
+    "word": "desk",
+    "level": 2,
+    "en": "My desk is ready.",
+    "ar": "مكتب الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 4
+  },
+  {
+    "id": "76-1",
+    "word": "sofa",
+    "level": 0,
+    "en": "Here is the sofa.",
+    "ar": "ها هو أريكة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 4
+  },
+  {
+    "id": "76-2",
+    "word": "sofa",
+    "level": 1,
+    "en": "The sofa is in our home.",
+    "ar": "يوجد أريكة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 4
+  },
+  {
+    "id": "76-3",
+    "word": "sofa",
+    "level": 2,
+    "en": "We need the sofa today.",
+    "ar": "نحتاج إلى أريكة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 4
+  },
+  {
+    "id": "77-1",
+    "word": "snow",
+    "level": 0,
+    "en": "Look at the snow.",
+    "ar": "انظر إلى ثلج.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 4
+  },
+  {
+    "id": "77-2",
+    "word": "snow",
+    "level": 1,
+    "en": "The snow is beautiful.",
+    "ar": "ثلج جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 4
+  },
+  {
+    "id": "77-3",
+    "word": "snow",
+    "level": 2,
+    "en": "We learn about the snow.",
+    "ar": "نتعلم عن ثلج.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 4
+  },
+  {
+    "id": "78-1",
+    "word": "tooth",
+    "level": 0,
+    "en": "This is my tooth.",
+    "ar": "هذا هو سن الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 4
+  },
+  {
+    "id": "78-2",
+    "word": "tooth",
+    "level": 1,
+    "en": "I can move my tooth.",
+    "ar": "أستطيع تحريك سن الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 4
+  },
+  {
+    "id": "78-3",
+    "word": "tooth",
+    "level": 2,
+    "en": "I take care of my tooth.",
+    "ar": "أعتني بـسن الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 4
+  },
+  {
+    "id": "79-1",
+    "word": "socks",
+    "level": 0,
+    "en": "I have my socks.",
+    "ar": "لدي جوارب.",
+    "rule": "have للتعبير عن الملكية.",
+    "unit": 4
+  },
+  {
+    "id": "79-2",
+    "word": "socks",
+    "level": 1,
+    "en": "My socks are clean.",
+    "ar": "جوارب الخاص بي نظيف.",
+    "rule": "نستخدم are مع الجمع.",
+    "unit": 4
+  },
+  {
+    "id": "79-3",
+    "word": "socks",
+    "level": 2,
+    "en": "I put on my socks.",
+    "ar": "أرتدي جوارب الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 4
+  },
+  {
+    "id": "80-1",
+    "word": "grandfather",
+    "level": 0,
+    "en": "My grandfather is kind.",
+    "ar": "جد لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 4
+  },
+  {
+    "id": "80-2",
+    "word": "grandfather",
+    "level": 1,
+    "en": "I talk to my grandfather.",
+    "ar": "أتحدث إلى جد.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 4
+  },
+  {
+    "id": "80-3",
+    "word": "grandfather",
+    "level": 2,
+    "en": "I help my grandfather at home.",
+    "ar": "أساعد جد في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 4
+  },
+  {
+    "id": "81-1",
+    "word": "street",
+    "level": 0,
+    "en": "This is the street.",
+    "ar": "هذا هو شارع.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 5
+  },
+  {
+    "id": "81-2",
+    "word": "street",
+    "level": 1,
+    "en": "We go to the street.",
+    "ar": "نذهب إلى شارع.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 5
+  },
+  {
+    "id": "81-3",
+    "word": "street",
+    "level": 2,
+    "en": "I like the street.",
+    "ar": "أنا أحب شارع.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 5
+  },
+  {
+    "id": "82-1",
+    "word": "draw",
+    "level": 0,
+    "en": "I can draw.",
+    "ar": "أستطيع أن أرسم.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 5
+  },
+  {
+    "id": "82-2",
+    "word": "draw",
+    "level": 1,
+    "en": "We draw at school.",
+    "ar": "نحن نرسم في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 5
+  },
+  {
+    "id": "82-3",
+    "word": "draw",
+    "level": 2,
+    "en": "I want to draw today.",
+    "ar": "أريد أن أرسم اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 5
+  },
+  {
+    "id": "83-1",
+    "word": "hot",
+    "level": 0,
+    "en": "The soup is hot.",
+    "ar": "الحساء ساخن.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 5
+  },
+  {
+    "id": "83-2",
+    "word": "hot",
+    "level": 1,
+    "en": "The sun feels hot.",
+    "ar": "تبدو الشمس حارة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 5
+  },
+  {
+    "id": "83-3",
+    "word": "hot",
+    "level": 2,
+    "en": "The tea is too hot.",
+    "ar": "الشاي ساخن جدًا.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 5
+  },
+  {
+    "id": "84-1",
+    "word": "pink",
+    "level": 0,
+    "en": "My bag is pink.",
+    "ar": "حقيبتي لونها وردي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 5
+  },
+  {
+    "id": "84-2",
+    "word": "pink",
+    "level": 1,
+    "en": "I like the color pink.",
+    "ar": "أحب اللون وردي.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 5
+  },
+  {
+    "id": "84-3",
+    "word": "pink",
+    "level": 2,
+    "en": "The balloon is pink.",
+    "ar": "البالون لونه وردي.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 5
+  },
+  {
+    "id": "85-1",
+    "word": "monkey",
+    "level": 0,
+    "en": "The monkey is here.",
+    "ar": "الـقرد هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 5
+  },
+  {
+    "id": "85-2",
+    "word": "monkey",
+    "level": 1,
+    "en": "A monkey can move.",
+    "ar": "يمكن للـقرد أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 5
+  },
+  {
+    "id": "85-3",
+    "word": "monkey",
+    "level": 2,
+    "en": "I like the monkey.",
+    "ar": "أنا أحب الـقرد.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 5
+  },
+  {
+    "id": "86-1",
+    "word": "lemon",
+    "level": 0,
+    "en": "I like a lemon.",
+    "ar": "أنا أحب ليمون.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 5
+  },
+  {
+    "id": "86-2",
+    "word": "lemon",
+    "level": 1,
+    "en": "We have a lemon at home.",
+    "ar": "لدينا ليمون في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 5
+  },
+  {
+    "id": "86-3",
+    "word": "lemon",
+    "level": 2,
+    "en": "Please give me a lemon.",
+    "ar": "من فضلك أعطني ليمون.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 5
+  },
+  {
+    "id": "87-1",
+    "word": "chair",
+    "level": 0,
+    "en": "This is my chair.",
+    "ar": "هذا هو كرسي الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 5
+  },
+  {
+    "id": "87-2",
+    "word": "chair",
+    "level": 1,
+    "en": "I use my chair at school.",
+    "ar": "أستخدم كرسي الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 5
+  },
+  {
+    "id": "87-3",
+    "word": "chair",
+    "level": 2,
+    "en": "My chair is ready.",
+    "ar": "كرسي الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 5
+  },
+  {
+    "id": "88-1",
+    "word": "lamp",
+    "level": 0,
+    "en": "Here is the lamp.",
+    "ar": "ها هو مصباح.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 5
+  },
+  {
+    "id": "88-2",
+    "word": "lamp",
+    "level": 1,
+    "en": "The lamp is in our home.",
+    "ar": "يوجد مصباح في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 5
+  },
+  {
+    "id": "88-3",
+    "word": "lamp",
+    "level": 2,
+    "en": "We need the lamp today.",
+    "ar": "نحتاج إلى مصباح اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 5
+  },
+  {
+    "id": "89-1",
+    "word": "wind",
+    "level": 0,
+    "en": "Look at the wind.",
+    "ar": "انظر إلى رياح.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 5
+  },
+  {
+    "id": "89-2",
+    "word": "wind",
+    "level": 1,
+    "en": "The wind is beautiful.",
+    "ar": "رياح جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 5
+  },
+  {
+    "id": "89-3",
+    "word": "wind",
+    "level": 2,
+    "en": "We learn about the wind.",
+    "ar": "نتعلم عن رياح.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 5
+  },
+  {
+    "id": "90-1",
+    "word": "tongue",
+    "level": 0,
+    "en": "This is my tongue.",
+    "ar": "هذا هو لسان الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 5
+  },
+  {
+    "id": "90-2",
+    "word": "tongue",
+    "level": 1,
+    "en": "I can move my tongue.",
+    "ar": "أستطيع تحريك لسان الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 5
+  },
+  {
+    "id": "90-3",
+    "word": "tongue",
+    "level": 2,
+    "en": "I take care of my tongue.",
+    "ar": "أعتني بـلسان الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 5
+  },
+  {
+    "id": "91-1",
+    "word": "hat",
+    "level": 0,
+    "en": "I have a hat.",
+    "ar": "لدي قبعة.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 5
+  },
+  {
+    "id": "91-2",
+    "word": "hat",
+    "level": 1,
+    "en": "My hat is clean.",
+    "ar": "قبعة الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 5
+  },
+  {
+    "id": "91-3",
+    "word": "hat",
+    "level": 2,
+    "en": "I put on my hat.",
+    "ar": "أرتدي قبعة الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 5
+  },
+  {
+    "id": "92-1",
+    "word": "friend",
+    "level": 0,
+    "en": "My friend is kind.",
+    "ar": "صديق لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 5
+  },
+  {
+    "id": "92-2",
+    "word": "friend",
+    "level": 1,
+    "en": "I talk to my friend.",
+    "ar": "أتحدث إلى صديق.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 5
+  },
+  {
+    "id": "92-3",
+    "word": "friend",
+    "level": 2,
+    "en": "I help my friend at home.",
+    "ar": "أساعد صديق في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 5
+  },
+  {
+    "id": "93-1",
+    "word": "road",
+    "level": 0,
+    "en": "This is the road.",
+    "ar": "هذا هو طريق.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 5
+  },
+  {
+    "id": "93-2",
+    "word": "road",
+    "level": 1,
+    "en": "We go to the road.",
+    "ar": "نذهب إلى طريق.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 5
+  },
+  {
+    "id": "93-3",
+    "word": "road",
+    "level": 2,
+    "en": "I like the road.",
+    "ar": "أنا أحب طريق.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 5
+  },
+  {
+    "id": "94-1",
+    "word": "sing",
+    "level": 0,
+    "en": "I can sing.",
+    "ar": "أستطيع أن أغني.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 5
+  },
+  {
+    "id": "94-2",
+    "word": "sing",
+    "level": 1,
+    "en": "We sing at school.",
+    "ar": "نحن نغني في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 5
+  },
+  {
+    "id": "94-3",
+    "word": "sing",
+    "level": 2,
+    "en": "I want to sing today.",
+    "ar": "أريد أن أغني اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 5
+  },
+  {
+    "id": "95-1",
+    "word": "cold",
+    "level": 0,
+    "en": "The water is cold.",
+    "ar": "الماء بارد.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 5
+  },
+  {
+    "id": "95-2",
+    "word": "cold",
+    "level": 1,
+    "en": "My hands feel cold.",
+    "ar": "أشعر بالبرد في يدي.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 5
+  },
+  {
+    "id": "95-3",
+    "word": "cold",
+    "level": 2,
+    "en": "The wind is cold today.",
+    "ar": "الرياح باردة اليوم.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 5
+  },
+  {
+    "id": "96-1",
+    "word": "black",
+    "level": 0,
+    "en": "My bag is black.",
+    "ar": "حقيبتي لونها أسود.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 5
+  },
+  {
+    "id": "96-2",
+    "word": "black",
+    "level": 1,
+    "en": "I like the color black.",
+    "ar": "أحب اللون أسود.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 5
+  },
+  {
+    "id": "96-3",
+    "word": "black",
+    "level": 2,
+    "en": "The balloon is black.",
+    "ar": "البالون لونه أسود.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 5
+  },
+  {
+    "id": "97-1",
+    "word": "rabbit",
+    "level": 0,
+    "en": "The rabbit is here.",
+    "ar": "الـأرنب هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 5
+  },
+  {
+    "id": "97-2",
+    "word": "rabbit",
+    "level": 1,
+    "en": "A rabbit can move.",
+    "ar": "يمكن للـأرنب أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 5
+  },
+  {
+    "id": "97-3",
+    "word": "rabbit",
+    "level": 2,
+    "en": "I like the rabbit.",
+    "ar": "أنا أحب الـأرنب.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 5
+  },
+  {
+    "id": "98-1",
+    "word": "carrot",
+    "level": 0,
+    "en": "I like a carrot.",
+    "ar": "أنا أحب جزرة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 5
+  },
+  {
+    "id": "98-2",
+    "word": "carrot",
+    "level": 1,
+    "en": "We have a carrot at home.",
+    "ar": "لدينا جزرة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 5
+  },
+  {
+    "id": "98-3",
+    "word": "carrot",
+    "level": 2,
+    "en": "Please give me a carrot.",
+    "ar": "من فضلك أعطني جزرة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 5
+  },
+  {
+    "id": "99-1",
+    "word": "table",
+    "level": 0,
+    "en": "This is my table.",
+    "ar": "هذا هو طاولة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 5
+  },
+  {
+    "id": "99-2",
+    "word": "table",
+    "level": 1,
+    "en": "I use my table at school.",
+    "ar": "أستخدم طاولة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 5
+  },
+  {
+    "id": "99-3",
+    "word": "table",
+    "level": 2,
+    "en": "My table is ready.",
+    "ar": "طاولة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 5
+  },
+  {
+    "id": "100-1",
+    "word": "mirror",
+    "level": 0,
+    "en": "Here is the mirror.",
+    "ar": "ها هو مرآة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 5
+  },
+  {
+    "id": "100-2",
+    "word": "mirror",
+    "level": 1,
+    "en": "The mirror is in our home.",
+    "ar": "يوجد مرآة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 5
+  },
+  {
+    "id": "100-3",
+    "word": "mirror",
+    "level": 2,
+    "en": "We need the mirror today.",
+    "ar": "نحتاج إلى مرآة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 5
+  },
+  {
+    "id": "101-1",
+    "word": "tree",
+    "level": 0,
+    "en": "Look at the tree.",
+    "ar": "انظر إلى شجرة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 6
+  },
+  {
+    "id": "101-2",
+    "word": "tree",
+    "level": 1,
+    "en": "The tree is beautiful.",
+    "ar": "شجرة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "101-3",
+    "word": "tree",
+    "level": 2,
+    "en": "We learn about the tree.",
+    "ar": "نتعلم عن شجرة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 6
+  },
+  {
+    "id": "102-1",
+    "word": "hand",
+    "level": 0,
+    "en": "This is my hand.",
+    "ar": "هذا هو يد الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 6
+  },
+  {
+    "id": "102-2",
+    "word": "hand",
+    "level": 1,
+    "en": "I can move my hand.",
+    "ar": "أستطيع تحريك يد الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 6
+  },
+  {
+    "id": "102-3",
+    "word": "hand",
+    "level": 2,
+    "en": "I take care of my hand.",
+    "ar": "أعتني بـيد الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 6
+  },
+  {
+    "id": "103-1",
+    "word": "cap",
+    "level": 0,
+    "en": "I have a cap.",
+    "ar": "لدي قبعة رياضية.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 6
+  },
+  {
+    "id": "103-2",
+    "word": "cap",
+    "level": 1,
+    "en": "My cap is clean.",
+    "ar": "قبعة رياضية الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 6
+  },
+  {
+    "id": "103-3",
+    "word": "cap",
+    "level": 2,
+    "en": "I put on my cap.",
+    "ar": "أرتدي قبعة رياضية الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 6
+  },
+  {
+    "id": "104-1",
+    "word": "family",
+    "level": 0,
+    "en": "My family is kind.",
+    "ar": "أسرة لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 6
+  },
+  {
+    "id": "104-2",
+    "word": "family",
+    "level": 1,
+    "en": "I talk to my family.",
+    "ar": "أتحدث إلى أسرة.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 6
+  },
+  {
+    "id": "104-3",
+    "word": "family",
+    "level": 2,
+    "en": "I help my family at home.",
+    "ar": "أساعد أسرة في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 6
+  },
+  {
+    "id": "105-1",
+    "word": "bridge",
+    "level": 0,
+    "en": "This is the bridge.",
+    "ar": "هذا هو جسر.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 6
+  },
+  {
+    "id": "105-2",
+    "word": "bridge",
+    "level": 1,
+    "en": "We go to the bridge.",
+    "ar": "نذهب إلى جسر.",
+    "rule": "go to تعني يذهب إلى.",
+    "unit": 6
+  },
+  {
+    "id": "105-3",
+    "word": "bridge",
+    "level": 2,
+    "en": "I like the bridge.",
+    "ar": "أنا أحب جسر.",
+    "rule": "I like للتعبير عن التفضيل.",
+    "unit": 6
+  },
+  {
+    "id": "106-1",
+    "word": "dance",
+    "level": 0,
+    "en": "I can dance.",
+    "ar": "أستطيع أن أرقص.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 6
+  },
+  {
+    "id": "106-2",
+    "word": "dance",
+    "level": 1,
+    "en": "We dance at school.",
+    "ar": "نحن نرقص في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 6
+  },
+  {
+    "id": "106-3",
+    "word": "dance",
+    "level": 2,
+    "en": "I want to dance today.",
+    "ar": "أريد أن أرقص اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 6
+  },
+  {
+    "id": "107-1",
+    "word": "clean",
+    "level": 0,
+    "en": "My hands are clean.",
+    "ar": "يداي نظيفتان.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 6
+  },
+  {
+    "id": "107-2",
+    "word": "clean",
+    "level": 1,
+    "en": "The classroom is clean.",
+    "ar": "الفصل نظيف.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 6
+  },
+  {
+    "id": "107-3",
+    "word": "clean",
+    "level": 2,
+    "en": "We keep our school clean.",
+    "ar": "نحافظ على نظافة مدرستنا.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 6
+  },
+  {
+    "id": "108-1",
+    "word": "white",
+    "level": 0,
+    "en": "My bag is white.",
+    "ar": "حقيبتي لونها أبيض.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "108-2",
+    "word": "white",
+    "level": 1,
+    "en": "I like the color white.",
+    "ar": "أحب اللون أبيض.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 6
+  },
+  {
+    "id": "108-3",
+    "word": "white",
+    "level": 2,
+    "en": "The balloon is white.",
+    "ar": "البالون لونه أبيض.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "109-1",
+    "word": "horse",
+    "level": 0,
+    "en": "The horse is here.",
+    "ar": "الـحصان هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 6
+  },
+  {
+    "id": "109-2",
+    "word": "horse",
+    "level": 1,
+    "en": "A horse can move.",
+    "ar": "يمكن للـحصان أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 6
+  },
+  {
+    "id": "109-3",
+    "word": "horse",
+    "level": 2,
+    "en": "I like the horse.",
+    "ar": "أنا أحب الـحصان.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 6
+  },
+  {
+    "id": "110-1",
+    "word": "potato",
+    "level": 0,
+    "en": "I like a potato.",
+    "ar": "أنا أحب بطاطس.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 6
+  },
+  {
+    "id": "110-2",
+    "word": "potato",
+    "level": 1,
+    "en": "We have a potato at home.",
+    "ar": "لدينا بطاطس في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 6
+  },
+  {
+    "id": "110-3",
+    "word": "potato",
+    "level": 2,
+    "en": "Please give me a potato.",
+    "ar": "من فضلك أعطني بطاطس.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 6
+  },
+  {
+    "id": "111-1",
+    "word": "board",
+    "level": 0,
+    "en": "This is my board.",
+    "ar": "هذا هو سبورة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 6
+  },
+  {
+    "id": "111-2",
+    "word": "board",
+    "level": 1,
+    "en": "I use my board at school.",
+    "ar": "أستخدم سبورة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 6
+  },
+  {
+    "id": "111-3",
+    "word": "board",
+    "level": 2,
+    "en": "My board is ready.",
+    "ar": "سبورة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 6
+  },
+  {
+    "id": "112-1",
+    "word": "kitchen",
+    "level": 0,
+    "en": "Here is the kitchen.",
+    "ar": "ها هو مطبخ.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 6
+  },
+  {
+    "id": "112-2",
+    "word": "kitchen",
+    "level": 1,
+    "en": "The kitchen is in our home.",
+    "ar": "يوجد مطبخ في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 6
+  },
+  {
+    "id": "112-3",
+    "word": "kitchen",
+    "level": 2,
+    "en": "We need the kitchen today.",
+    "ar": "نحتاج إلى مطبخ اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 6
+  },
+  {
+    "id": "113-1",
+    "word": "flower",
+    "level": 0,
+    "en": "Look at the flower.",
+    "ar": "انظر إلى زهرة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 6
+  },
+  {
+    "id": "113-2",
+    "word": "flower",
+    "level": 1,
+    "en": "The flower is beautiful.",
+    "ar": "زهرة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "113-3",
+    "word": "flower",
+    "level": 2,
+    "en": "We learn about the flower.",
+    "ar": "نتعلم عن زهرة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 6
+  },
+  {
+    "id": "114-1",
+    "word": "finger",
+    "level": 0,
+    "en": "This is my finger.",
+    "ar": "هذا هو إصبع الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 6
+  },
+  {
+    "id": "114-2",
+    "word": "finger",
+    "level": 1,
+    "en": "I can move my finger.",
+    "ar": "أستطيع تحريك إصبع الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 6
+  },
+  {
+    "id": "114-3",
+    "word": "finger",
+    "level": 2,
+    "en": "I take care of my finger.",
+    "ar": "أعتني بـإصبع الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 6
+  },
+  {
+    "id": "115-1",
+    "word": "coat",
+    "level": 0,
+    "en": "I have a coat.",
+    "ar": "لدي معطف.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 6
+  },
+  {
+    "id": "115-2",
+    "word": "coat",
+    "level": 1,
+    "en": "My coat is clean.",
+    "ar": "معطف الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 6
+  },
+  {
+    "id": "115-3",
+    "word": "coat",
+    "level": 2,
+    "en": "I put on my coat.",
+    "ar": "أرتدي معطف الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 6
+  },
+  {
+    "id": "116-1",
+    "word": "doctor",
+    "level": 0,
+    "en": "My doctor is kind.",
+    "ar": "طبيب لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 6
+  },
+  {
+    "id": "116-2",
+    "word": "doctor",
+    "level": 1,
+    "en": "I talk to my doctor.",
+    "ar": "أتحدث إلى طبيب.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 6
+  },
+  {
+    "id": "116-3",
+    "word": "doctor",
+    "level": 2,
+    "en": "I help my doctor at home.",
+    "ar": "أساعد طبيب في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 6
+  },
+  {
+    "id": "117-1",
+    "word": "bus",
+    "level": 0,
+    "en": "This is a bus.",
+    "ar": "هذه حافلة.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 6
+  },
+  {
+    "id": "117-2",
+    "word": "bus",
+    "level": 1,
+    "en": "We travel by bus.",
+    "ar": "نسافر بواسطة حافلة.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 6
+  },
+  {
+    "id": "117-3",
+    "word": "bus",
+    "level": 2,
+    "en": "The bus is ready.",
+    "ar": "حافلة جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 6
+  },
+  {
+    "id": "118-1",
+    "word": "play",
+    "level": 0,
+    "en": "I can play.",
+    "ar": "أستطيع أن ألعب.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 6
+  },
+  {
+    "id": "118-2",
+    "word": "play",
+    "level": 1,
+    "en": "We play at school.",
+    "ar": "نحن نلعب في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 6
+  },
+  {
+    "id": "118-3",
+    "word": "play",
+    "level": 2,
+    "en": "I want to play today.",
+    "ar": "أريد أن ألعب اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 6
+  },
+  {
+    "id": "119-1",
+    "word": "dirty",
+    "level": 0,
+    "en": "My shoes are dirty.",
+    "ar": "حذائي متسخ.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 6
+  },
+  {
+    "id": "119-2",
+    "word": "dirty",
+    "level": 1,
+    "en": "The floor looks dirty.",
+    "ar": "تبدو الأرضية متسخة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 6
+  },
+  {
+    "id": "119-3",
+    "word": "dirty",
+    "level": 2,
+    "en": "We wash dirty hands.",
+    "ar": "نغسل الأيدي المتسخة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 6
+  },
+  {
+    "id": "120-1",
+    "word": "brown",
+    "level": 0,
+    "en": "My bag is brown.",
+    "ar": "حقيبتي لونها بني.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "120-2",
+    "word": "brown",
+    "level": 1,
+    "en": "I like the color brown.",
+    "ar": "أحب اللون بني.",
+    "rule": "نستخدم the color قبل اسم اللون.",
+    "unit": 6
+  },
+  {
+    "id": "120-3",
+    "word": "brown",
+    "level": 2,
+    "en": "The balloon is brown.",
+    "ar": "البالون لونه بني.",
+    "rule": "تأتي صفة اللون بعد is.",
+    "unit": 6
+  },
+  {
+    "id": "121-1",
+    "word": "cow",
+    "level": 0,
+    "en": "The cow is here.",
+    "ar": "الـبقرة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 7
+  },
+  {
+    "id": "121-2",
+    "word": "cow",
+    "level": 1,
+    "en": "A cow can move.",
+    "ar": "يمكن للـبقرة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 7
+  },
+  {
+    "id": "121-3",
+    "word": "cow",
+    "level": 2,
+    "en": "I like the cow.",
+    "ar": "أنا أحب الـبقرة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 7
+  },
+  {
+    "id": "122-1",
+    "word": "tomato",
+    "level": 0,
+    "en": "I like a tomato.",
+    "ar": "أنا أحب طماطم.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 7
+  },
+  {
+    "id": "122-2",
+    "word": "tomato",
+    "level": 1,
+    "en": "We have a tomato at home.",
+    "ar": "لدينا طماطم في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 7
+  },
+  {
+    "id": "122-3",
+    "word": "tomato",
+    "level": 2,
+    "en": "Please give me a tomato.",
+    "ar": "من فضلك أعطني طماطم.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 7
+  },
+  {
+    "id": "123-1",
+    "word": "paper",
+    "level": 0,
+    "en": "This is my paper.",
+    "ar": "هذا هو ورقة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 7
+  },
+  {
+    "id": "123-2",
+    "word": "paper",
+    "level": 1,
+    "en": "I use my paper at school.",
+    "ar": "أستخدم ورقة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 7
+  },
+  {
+    "id": "123-3",
+    "word": "paper",
+    "level": 2,
+    "en": "My paper is ready.",
+    "ar": "ورقة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 7
+  },
+  {
+    "id": "124-1",
+    "word": "bathroom",
+    "level": 0,
+    "en": "Here is the bathroom.",
+    "ar": "ها هو حمام.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 7
+  },
+  {
+    "id": "124-2",
+    "word": "bathroom",
+    "level": 1,
+    "en": "The bathroom is in our home.",
+    "ar": "يوجد حمام في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 7
+  },
+  {
+    "id": "124-3",
+    "word": "bathroom",
+    "level": 2,
+    "en": "We need the bathroom today.",
+    "ar": "نحتاج إلى حمام اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 7
+  },
+  {
+    "id": "125-1",
+    "word": "grass",
+    "level": 0,
+    "en": "Look at the grass.",
+    "ar": "انظر إلى عشب.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 7
+  },
+  {
+    "id": "125-2",
+    "word": "grass",
+    "level": 1,
+    "en": "The grass is beautiful.",
+    "ar": "عشب جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 7
+  },
+  {
+    "id": "125-3",
+    "word": "grass",
+    "level": 2,
+    "en": "We learn about the grass.",
+    "ar": "نتعلم عن عشب.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 7
+  },
+  {
+    "id": "126-1",
+    "word": "arm",
+    "level": 0,
+    "en": "This is my arm.",
+    "ar": "هذا هو ذراع الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 7
+  },
+  {
+    "id": "126-2",
+    "word": "arm",
+    "level": 1,
+    "en": "I can move my arm.",
+    "ar": "أستطيع تحريك ذراع الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 7
+  },
+  {
+    "id": "126-3",
+    "word": "arm",
+    "level": 2,
+    "en": "I take care of my arm.",
+    "ar": "أعتني بـذراع الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 7
+  },
+  {
+    "id": "127-1",
+    "word": "jacket",
+    "level": 0,
+    "en": "I have a jacket.",
+    "ar": "لدي سترة.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 7
+  },
+  {
+    "id": "127-2",
+    "word": "jacket",
+    "level": 1,
+    "en": "My jacket is clean.",
+    "ar": "سترة الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 7
+  },
+  {
+    "id": "127-3",
+    "word": "jacket",
+    "level": 2,
+    "en": "I put on my jacket.",
+    "ar": "أرتدي سترة الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 7
+  },
+  {
+    "id": "128-1",
+    "word": "nurse",
+    "level": 0,
+    "en": "My nurse is kind.",
+    "ar": "ممرضة لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 7
+  },
+  {
+    "id": "128-2",
+    "word": "nurse",
+    "level": 1,
+    "en": "I talk to my nurse.",
+    "ar": "أتحدث إلى ممرضة.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 7
+  },
+  {
+    "id": "128-3",
+    "word": "nurse",
+    "level": 2,
+    "en": "I help my nurse at home.",
+    "ar": "أساعد ممرضة في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 7
+  },
+  {
+    "id": "129-1",
+    "word": "car",
+    "level": 0,
+    "en": "This is a car.",
+    "ar": "هذه سيارة.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 7
+  },
+  {
+    "id": "129-2",
+    "word": "car",
+    "level": 1,
+    "en": "We travel by car.",
+    "ar": "نسافر بواسطة سيارة.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 7
+  },
+  {
+    "id": "129-3",
+    "word": "car",
+    "level": 2,
+    "en": "The car is ready.",
+    "ar": "سيارة جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 7
+  },
+  {
+    "id": "130-1",
+    "word": "eat",
+    "level": 0,
+    "en": "I can eat.",
+    "ar": "أستطيع أن آكل.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 7
+  },
+  {
+    "id": "130-2",
+    "word": "eat",
+    "level": 1,
+    "en": "We eat at school.",
+    "ar": "نحن نأكل في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 7
+  },
+  {
+    "id": "130-3",
+    "word": "eat",
+    "level": 2,
+    "en": "I want to eat today.",
+    "ar": "أريد أن آكل اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 7
+  },
+  {
+    "id": "131-1",
+    "word": "long",
+    "level": 0,
+    "en": "The rope is long.",
+    "ar": "الحبل طويل.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 7
+  },
+  {
+    "id": "131-2",
+    "word": "long",
+    "level": 1,
+    "en": "The road is long.",
+    "ar": "الطريق طويل.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 7
+  },
+  {
+    "id": "131-3",
+    "word": "long",
+    "level": 2,
+    "en": "This line looks long.",
+    "ar": "يبدو هذا الخط طويلًا.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 7
+  },
+  {
+    "id": "132-1",
+    "word": "goat",
+    "level": 0,
+    "en": "The goat is here.",
+    "ar": "الـماعز هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 7
+  },
+  {
+    "id": "132-2",
+    "word": "goat",
+    "level": 1,
+    "en": "A goat can move.",
+    "ar": "يمكن للـماعز أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 7
+  },
+  {
+    "id": "132-3",
+    "word": "goat",
+    "level": 2,
+    "en": "I like the goat.",
+    "ar": "أنا أحب الـماعز.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 7
+  },
+  {
+    "id": "133-1",
+    "word": "onion",
+    "level": 0,
+    "en": "I like an onion.",
+    "ar": "أنا أحب بصلة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 7
+  },
+  {
+    "id": "133-2",
+    "word": "onion",
+    "level": 1,
+    "en": "We have an onion at home.",
+    "ar": "لدينا بصلة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 7
+  },
+  {
+    "id": "133-3",
+    "word": "onion",
+    "level": 2,
+    "en": "Please give me an onion.",
+    "ar": "من فضلك أعطني بصلة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 7
+  },
+  {
+    "id": "134-1",
+    "word": "notebook",
+    "level": 0,
+    "en": "This is my notebook.",
+    "ar": "هذا هو دفتر الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 7
+  },
+  {
+    "id": "134-2",
+    "word": "notebook",
+    "level": 1,
+    "en": "I use my notebook at school.",
+    "ar": "أستخدم دفتر الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 7
+  },
+  {
+    "id": "134-3",
+    "word": "notebook",
+    "level": 2,
+    "en": "My notebook is ready.",
+    "ar": "دفتر الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 7
+  },
+  {
+    "id": "135-1",
+    "word": "bedroom",
+    "level": 0,
+    "en": "Here is the bedroom.",
+    "ar": "ها هو غرفة نوم.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 7
+  },
+  {
+    "id": "135-2",
+    "word": "bedroom",
+    "level": 1,
+    "en": "The bedroom is in our home.",
+    "ar": "يوجد غرفة نوم في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 7
+  },
+  {
+    "id": "135-3",
+    "word": "bedroom",
+    "level": 2,
+    "en": "We need the bedroom today.",
+    "ar": "نحتاج إلى غرفة نوم اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 7
+  },
+  {
+    "id": "136-1",
+    "word": "leaf",
+    "level": 0,
+    "en": "Look at the leaf.",
+    "ar": "انظر إلى ورقة شجر.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 7
+  },
+  {
+    "id": "136-2",
+    "word": "leaf",
+    "level": 1,
+    "en": "The leaf is beautiful.",
+    "ar": "ورقة شجر جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 7
+  },
+  {
+    "id": "136-3",
+    "word": "leaf",
+    "level": 2,
+    "en": "We learn about the leaf.",
+    "ar": "نتعلم عن ورقة شجر.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 7
+  },
+  {
+    "id": "137-1",
+    "word": "leg",
+    "level": 0,
+    "en": "This is my leg.",
+    "ar": "هذا هو ساق الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 7
+  },
+  {
+    "id": "137-2",
+    "word": "leg",
+    "level": 1,
+    "en": "I can move my leg.",
+    "ar": "أستطيع تحريك ساق الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 7
+  },
+  {
+    "id": "137-3",
+    "word": "leg",
+    "level": 2,
+    "en": "I take care of my leg.",
+    "ar": "أعتني بـساق الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 7
+  },
+  {
+    "id": "138-1",
+    "word": "gloves",
+    "level": 0,
+    "en": "I have my gloves.",
+    "ar": "لدي قفازات.",
+    "rule": "have للتعبير عن الملكية.",
+    "unit": 7
+  },
+  {
+    "id": "138-2",
+    "word": "gloves",
+    "level": 1,
+    "en": "My gloves are clean.",
+    "ar": "قفازات الخاص بي نظيف.",
+    "rule": "نستخدم are مع الجمع.",
+    "unit": 7
+  },
+  {
+    "id": "138-3",
+    "word": "gloves",
+    "level": 2,
+    "en": "I put on my gloves.",
+    "ar": "أرتدي قفازات الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 7
+  },
+  {
+    "id": "139-1",
+    "word": "farmer",
+    "level": 0,
+    "en": "My farmer is kind.",
+    "ar": "مزارع لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 7
+  },
+  {
+    "id": "139-2",
+    "word": "farmer",
+    "level": 1,
+    "en": "I talk to my farmer.",
+    "ar": "أتحدث إلى مزارع.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 7
+  },
+  {
+    "id": "139-3",
+    "word": "farmer",
+    "level": 2,
+    "en": "I help my farmer at home.",
+    "ar": "أساعد مزارع في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 7
+  },
+  {
+    "id": "140-1",
+    "word": "train",
+    "level": 0,
+    "en": "This is a train.",
+    "ar": "هذه قطار.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 7
+  },
+  {
+    "id": "140-2",
+    "word": "train",
+    "level": 1,
+    "en": "We travel by train.",
+    "ar": "نسافر بواسطة قطار.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 7
+  },
+  {
+    "id": "140-3",
+    "word": "train",
+    "level": 2,
+    "en": "The train is ready.",
+    "ar": "قطار جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 7
+  },
+  {
+    "id": "141-1",
+    "word": "drink",
+    "level": 0,
+    "en": "I can drink.",
+    "ar": "أستطيع أن أشرب.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 8
+  },
+  {
+    "id": "141-2",
+    "word": "drink",
+    "level": 1,
+    "en": "We drink at school.",
+    "ar": "نحن نشرب في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 8
+  },
+  {
+    "id": "141-3",
+    "word": "drink",
+    "level": 2,
+    "en": "I want to drink today.",
+    "ar": "أريد أن أشرب اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 8
+  },
+  {
+    "id": "142-1",
+    "word": "short",
+    "level": 0,
+    "en": "The pencil is short.",
+    "ar": "قلم الرصاص قصير.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 8
+  },
+  {
+    "id": "142-2",
+    "word": "short",
+    "level": 1,
+    "en": "The story is short.",
+    "ar": "القصة قصيرة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 8
+  },
+  {
+    "id": "142-3",
+    "word": "short",
+    "level": 2,
+    "en": "This line looks short.",
+    "ar": "يبدو هذا الخط قصيرًا.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 8
+  },
+  {
+    "id": "143-1",
+    "word": "sheep",
+    "level": 0,
+    "en": "The sheep is here.",
+    "ar": "الـخروف هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 8
+  },
+  {
+    "id": "143-2",
+    "word": "sheep",
+    "level": 1,
+    "en": "A sheep can move.",
+    "ar": "يمكن للـخروف أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 8
+  },
+  {
+    "id": "143-3",
+    "word": "sheep",
+    "level": 2,
+    "en": "I like the sheep.",
+    "ar": "أنا أحب الـخروف.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 8
+  },
+  {
+    "id": "144-1",
+    "word": "bread",
+    "level": 0,
+    "en": "I like bread.",
+    "ar": "أنا أحب خبز.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 8
+  },
+  {
+    "id": "144-2",
+    "word": "bread",
+    "level": 1,
+    "en": "We have bread at home.",
+    "ar": "لدينا خبز في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 8
+  },
+  {
+    "id": "144-3",
+    "word": "bread",
+    "level": 2,
+    "en": "Please give me bread.",
+    "ar": "من فضلك أعطني خبز.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 8
+  },
+  {
+    "id": "145-1",
+    "word": "crayon",
+    "level": 0,
+    "en": "This is my crayon.",
+    "ar": "هذا هو قلم تلوين الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 8
+  },
+  {
+    "id": "145-2",
+    "word": "crayon",
+    "level": 1,
+    "en": "I use my crayon at school.",
+    "ar": "أستخدم قلم تلوين الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 8
+  },
+  {
+    "id": "145-3",
+    "word": "crayon",
+    "level": 2,
+    "en": "My crayon is ready.",
+    "ar": "قلم تلوين الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 8
+  },
+  {
+    "id": "146-1",
+    "word": "garden",
+    "level": 0,
+    "en": "Here is the garden.",
+    "ar": "ها هو حديقة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 8
+  },
+  {
+    "id": "146-2",
+    "word": "garden",
+    "level": 1,
+    "en": "The garden is in our home.",
+    "ar": "يوجد حديقة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 8
+  },
+  {
+    "id": "146-3",
+    "word": "garden",
+    "level": 2,
+    "en": "We need the garden today.",
+    "ar": "نحتاج إلى حديقة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 8
+  },
+  {
+    "id": "147-1",
+    "word": "river",
+    "level": 0,
+    "en": "Look at the river.",
+    "ar": "انظر إلى نهر.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 8
+  },
+  {
+    "id": "147-2",
+    "word": "river",
+    "level": 1,
+    "en": "The river is beautiful.",
+    "ar": "نهر جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 8
+  },
+  {
+    "id": "147-3",
+    "word": "river",
+    "level": 2,
+    "en": "We learn about the river.",
+    "ar": "نتعلم عن نهر.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 8
+  },
+  {
+    "id": "148-1",
+    "word": "foot",
+    "level": 0,
+    "en": "This is my foot.",
+    "ar": "هذا هو قدم الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 8
+  },
+  {
+    "id": "148-2",
+    "word": "foot",
+    "level": 1,
+    "en": "I can move my foot.",
+    "ar": "أستطيع تحريك قدم الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 8
+  },
+  {
+    "id": "148-3",
+    "word": "foot",
+    "level": 2,
+    "en": "I take care of my foot.",
+    "ar": "أعتني بـقدم الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 8
+  },
+  {
+    "id": "149-1",
+    "word": "scarf",
+    "level": 0,
+    "en": "I have a scarf.",
+    "ar": "لدي وشاح.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 8
+  },
+  {
+    "id": "149-2",
+    "word": "scarf",
+    "level": 1,
+    "en": "My scarf is clean.",
+    "ar": "وشاح الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 8
+  },
+  {
+    "id": "149-3",
+    "word": "scarf",
+    "level": 2,
+    "en": "I put on my scarf.",
+    "ar": "أرتدي وشاح الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 8
+  },
+  {
+    "id": "150-1",
+    "word": "driver",
+    "level": 0,
+    "en": "My driver is kind.",
+    "ar": "سائق لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 8
+  },
+  {
+    "id": "150-2",
+    "word": "driver",
+    "level": 1,
+    "en": "I talk to my driver.",
+    "ar": "أتحدث إلى سائق.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 8
+  },
+  {
+    "id": "150-3",
+    "word": "driver",
+    "level": 2,
+    "en": "I help my driver at home.",
+    "ar": "أساعد سائق في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 8
+  },
+  {
+    "id": "151-1",
+    "word": "plane",
+    "level": 0,
+    "en": "This is a plane.",
+    "ar": "هذه طائرة.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 8
+  },
+  {
+    "id": "151-2",
+    "word": "plane",
+    "level": 1,
+    "en": "We travel by plane.",
+    "ar": "نسافر بواسطة طائرة.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 8
+  },
+  {
+    "id": "151-3",
+    "word": "plane",
+    "level": 2,
+    "en": "The plane is ready.",
+    "ar": "طائرة جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 8
+  },
+  {
+    "id": "152-1",
+    "word": "sleep",
+    "level": 0,
+    "en": "I can sleep.",
+    "ar": "أستطيع أن أنام.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 8
+  },
+  {
+    "id": "152-2",
+    "word": "sleep",
+    "level": 1,
+    "en": "We sleep at school.",
+    "ar": "نحن ننام في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 8
+  },
+  {
+    "id": "152-3",
+    "word": "sleep",
+    "level": 2,
+    "en": "I want to sleep today.",
+    "ar": "أريد أن أنام اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 8
+  },
+  {
+    "id": "153-1",
+    "word": "new",
+    "level": 0,
+    "en": "My bag is new.",
+    "ar": "حقيبتي جديدة.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 8
+  },
+  {
+    "id": "153-2",
+    "word": "new",
+    "level": 1,
+    "en": "I have a new book.",
+    "ar": "لدي كتاب جديد.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 8
+  },
+  {
+    "id": "153-3",
+    "word": "new",
+    "level": 2,
+    "en": "The toy looks new.",
+    "ar": "تبدو اللعبة جديدة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 8
+  },
+  {
+    "id": "154-1",
+    "word": "duck",
+    "level": 0,
+    "en": "The duck is here.",
+    "ar": "الـبطة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 8
+  },
+  {
+    "id": "154-2",
+    "word": "duck",
+    "level": 1,
+    "en": "A duck can move.",
+    "ar": "يمكن للـبطة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 8
+  },
+  {
+    "id": "154-3",
+    "word": "duck",
+    "level": 2,
+    "en": "I like the duck.",
+    "ar": "أنا أحب الـبطة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 8
+  },
+  {
+    "id": "155-1",
+    "word": "rice",
+    "level": 0,
+    "en": "I like rice.",
+    "ar": "أنا أحب أرز.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 8
+  },
+  {
+    "id": "155-2",
+    "word": "rice",
+    "level": 1,
+    "en": "We have rice at home.",
+    "ar": "لدينا أرز في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 8
+  },
+  {
+    "id": "155-3",
+    "word": "rice",
+    "level": 2,
+    "en": "Please give me rice.",
+    "ar": "من فضلك أعطني أرز.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 8
+  },
+  {
+    "id": "156-1",
+    "word": "scissors",
+    "level": 0,
+    "en": "These are my scissors.",
+    "ar": "هذا مقصي.",
+    "rule": "These are للإشارة إلى الجمع.",
+    "unit": 8
+  },
+  {
+    "id": "156-2",
+    "word": "scissors",
+    "level": 1,
+    "en": "I use scissors at school.",
+    "ar": "أستخدم المقص في المدرسة.",
+    "rule": "نستخدم الفعل بعد I.",
+    "unit": 8
+  },
+  {
+    "id": "156-3",
+    "word": "scissors",
+    "level": 2,
+    "en": "My scissors are ready.",
+    "ar": "مقصي جاهز.",
+    "rule": "نستخدم are مع صيغة الجمع.",
+    "unit": 8
+  },
+  {
+    "id": "157-1",
+    "word": "fridge",
+    "level": 0,
+    "en": "Here is the fridge.",
+    "ar": "ها هو ثلاجة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 8
+  },
+  {
+    "id": "157-2",
+    "word": "fridge",
+    "level": 1,
+    "en": "The fridge is in our home.",
+    "ar": "يوجد ثلاجة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 8
+  },
+  {
+    "id": "157-3",
+    "word": "fridge",
+    "level": 2,
+    "en": "We need the fridge today.",
+    "ar": "نحتاج إلى ثلاجة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 8
+  },
+  {
+    "id": "158-1",
+    "word": "sea",
+    "level": 0,
+    "en": "Look at the sea.",
+    "ar": "انظر إلى بحر.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 8
+  },
+  {
+    "id": "158-2",
+    "word": "sea",
+    "level": 1,
+    "en": "The sea is beautiful.",
+    "ar": "بحر جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 8
+  },
+  {
+    "id": "158-3",
+    "word": "sea",
+    "level": 2,
+    "en": "We learn about the sea.",
+    "ar": "نتعلم عن بحر.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 8
+  },
+  {
+    "id": "159-1",
+    "word": "knee",
+    "level": 0,
+    "en": "This is my knee.",
+    "ar": "هذا هو ركبة الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 8
+  },
+  {
+    "id": "159-2",
+    "word": "knee",
+    "level": 1,
+    "en": "I can move my knee.",
+    "ar": "أستطيع تحريك ركبة الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 8
+  },
+  {
+    "id": "159-3",
+    "word": "knee",
+    "level": 2,
+    "en": "I take care of my knee.",
+    "ar": "أعتني بـركبة الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 8
+  },
+  {
+    "id": "160-1",
+    "word": "belt",
+    "level": 0,
+    "en": "I have a belt.",
+    "ar": "لدي حزام.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 8
+  },
+  {
+    "id": "160-2",
+    "word": "belt",
+    "level": 1,
+    "en": "My belt is clean.",
+    "ar": "حزام الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 8
+  },
+  {
+    "id": "160-3",
+    "word": "belt",
+    "level": 2,
+    "en": "I put on my belt.",
+    "ar": "أرتدي حزام الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 8
+  },
+  {
+    "id": "161-1",
+    "word": "police officer",
+    "level": 0,
+    "en": "My police officer is kind.",
+    "ar": "شرطي لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 9
+  },
+  {
+    "id": "161-2",
+    "word": "police officer",
+    "level": 1,
+    "en": "I talk to my police officer.",
+    "ar": "أتحدث إلى شرطي.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 9
+  },
+  {
+    "id": "161-3",
+    "word": "police officer",
+    "level": 2,
+    "en": "I help my police officer at home.",
+    "ar": "أساعد شرطي في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 9
+  },
+  {
+    "id": "162-1",
+    "word": "boat",
+    "level": 0,
+    "en": "This is a boat.",
+    "ar": "هذه قارب.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 9
+  },
+  {
+    "id": "162-2",
+    "word": "boat",
+    "level": 1,
+    "en": "We travel by boat.",
+    "ar": "نسافر بواسطة قارب.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 9
+  },
+  {
+    "id": "162-3",
+    "word": "boat",
+    "level": 2,
+    "en": "The boat is ready.",
+    "ar": "قارب جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 9
+  },
+  {
+    "id": "163-1",
+    "word": "wake",
+    "level": 0,
+    "en": "I can wake.",
+    "ar": "أستطيع أن أستيقظ.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 9
+  },
+  {
+    "id": "163-2",
+    "word": "wake",
+    "level": 1,
+    "en": "We wake at school.",
+    "ar": "نحن نستيقظ في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 9
+  },
+  {
+    "id": "163-3",
+    "word": "wake",
+    "level": 2,
+    "en": "I want to wake today.",
+    "ar": "أريد أن أستيقظ اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 9
+  },
+  {
+    "id": "164-1",
+    "word": "old",
+    "level": 0,
+    "en": "This book is old.",
+    "ar": "هذا الكتاب قديم.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 9
+  },
+  {
+    "id": "164-2",
+    "word": "old",
+    "level": 1,
+    "en": "The tree is old.",
+    "ar": "الشجرة قديمة.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 9
+  },
+  {
+    "id": "164-3",
+    "word": "old",
+    "level": 2,
+    "en": "My toy looks old.",
+    "ar": "تبدو لعبتي قديمة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 9
+  },
+  {
+    "id": "165-1",
+    "word": "chicken",
+    "level": 0,
+    "en": "The chicken is here.",
+    "ar": "الـدجاجة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 9
+  },
+  {
+    "id": "165-2",
+    "word": "chicken",
+    "level": 1,
+    "en": "A chicken can move.",
+    "ar": "يمكن للـدجاجة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 9
+  },
+  {
+    "id": "165-3",
+    "word": "chicken",
+    "level": 2,
+    "en": "I like the chicken.",
+    "ar": "أنا أحب الـدجاجة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 9
+  },
+  {
+    "id": "166-1",
+    "word": "milk",
+    "level": 0,
+    "en": "I like milk.",
+    "ar": "أنا أحب حليب.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 9
+  },
+  {
+    "id": "166-2",
+    "word": "milk",
+    "level": 1,
+    "en": "We have milk at home.",
+    "ar": "لدينا حليب في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 9
+  },
+  {
+    "id": "166-3",
+    "word": "milk",
+    "level": 2,
+    "en": "Please give me milk.",
+    "ar": "من فضلك أعطني حليب.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 9
+  },
+  {
+    "id": "167-1",
+    "word": "glue",
+    "level": 0,
+    "en": "This is my glue.",
+    "ar": "هذا هو صمغ الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 9
+  },
+  {
+    "id": "167-2",
+    "word": "glue",
+    "level": 1,
+    "en": "I use my glue at school.",
+    "ar": "أستخدم صمغ الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 9
+  },
+  {
+    "id": "167-3",
+    "word": "glue",
+    "level": 2,
+    "en": "My glue is ready.",
+    "ar": "صمغ الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 9
+  },
+  {
+    "id": "168-1",
+    "word": "cup",
+    "level": 0,
+    "en": "Here is the cup.",
+    "ar": "ها هو كوب.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 9
+  },
+  {
+    "id": "168-2",
+    "word": "cup",
+    "level": 1,
+    "en": "The cup is in our home.",
+    "ar": "يوجد كوب في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 9
+  },
+  {
+    "id": "168-3",
+    "word": "cup",
+    "level": 2,
+    "en": "We need the cup today.",
+    "ar": "نحتاج إلى كوب اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 9
+  },
+  {
+    "id": "169-1",
+    "word": "beach",
+    "level": 0,
+    "en": "Look at the beach.",
+    "ar": "انظر إلى شاطئ.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 9
+  },
+  {
+    "id": "169-2",
+    "word": "beach",
+    "level": 1,
+    "en": "The beach is beautiful.",
+    "ar": "شاطئ جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 9
+  },
+  {
+    "id": "169-3",
+    "word": "beach",
+    "level": 2,
+    "en": "We learn about the beach.",
+    "ar": "نتعلم عن شاطئ.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 9
+  },
+  {
+    "id": "170-1",
+    "word": "face",
+    "level": 0,
+    "en": "This is my face.",
+    "ar": "هذا هو وجه الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 9
+  },
+  {
+    "id": "170-2",
+    "word": "face",
+    "level": 1,
+    "en": "I can move my face.",
+    "ar": "أستطيع تحريك وجه الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 9
+  },
+  {
+    "id": "170-3",
+    "word": "face",
+    "level": 2,
+    "en": "I take care of my face.",
+    "ar": "أعتني بـوجه الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 9
+  },
+  {
+    "id": "171-1",
+    "word": "boots",
+    "level": 0,
+    "en": "I have a boots.",
+    "ar": "لدي حذاء طويل.",
+    "rule": "نستخدم have للملكية.",
+    "unit": 9
+  },
+  {
+    "id": "171-2",
+    "word": "boots",
+    "level": 1,
+    "en": "My boots is clean.",
+    "ar": "حذاء طويل الخاص بي نظيف.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 9
+  },
+  {
+    "id": "171-3",
+    "word": "boots",
+    "level": 2,
+    "en": "I put on my boots.",
+    "ar": "أرتدي حذاء طويل الخاص بي.",
+    "rule": "put on تعني يرتدي.",
+    "unit": 9
+  },
+  {
+    "id": "172-1",
+    "word": "chef",
+    "level": 0,
+    "en": "My chef is kind.",
+    "ar": "طاه لطيف.",
+    "rule": "is تربط الاسم بالصفة.",
+    "unit": 9
+  },
+  {
+    "id": "172-2",
+    "word": "chef",
+    "level": 1,
+    "en": "I talk to my chef.",
+    "ar": "أتحدث إلى طاه.",
+    "rule": "نستخدم to بعد talk.",
+    "unit": 9
+  },
+  {
+    "id": "172-3",
+    "word": "chef",
+    "level": 2,
+    "en": "I help my chef at home.",
+    "ar": "أساعد طاه في المنزل.",
+    "rule": "نستخدم الفعل help بعد I.",
+    "unit": 9
+  },
+  {
+    "id": "173-1",
+    "word": "bike",
+    "level": 0,
+    "en": "This is a bike.",
+    "ar": "هذه دراجة.",
+    "rule": "This is للتعريف بشيء.",
+    "unit": 9
+  },
+  {
+    "id": "173-2",
+    "word": "bike",
+    "level": 1,
+    "en": "We travel by bike.",
+    "ar": "نسافر بواسطة دراجة.",
+    "rule": "نستخدم by مع وسيلة النقل.",
+    "unit": 9
+  },
+  {
+    "id": "173-3",
+    "word": "bike",
+    "level": 2,
+    "en": "The bike is ready.",
+    "ar": "دراجة جاهزة.",
+    "rule": "نستخدم is لوصف المفرد.",
+    "unit": 9
+  },
+  {
+    "id": "174-1",
+    "word": "wash",
+    "level": 0,
+    "en": "I can wash.",
+    "ar": "أستطيع أن أغسل.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 9
+  },
+  {
+    "id": "174-2",
+    "word": "wash",
+    "level": 1,
+    "en": "We wash at school.",
+    "ar": "نحن نغسل في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 9
+  },
+  {
+    "id": "174-3",
+    "word": "wash",
+    "level": 2,
+    "en": "I want to wash today.",
+    "ar": "أريد أن أغسل اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 9
+  },
+  {
+    "id": "175-1",
+    "word": "strong",
+    "level": 0,
+    "en": "I feel strong.",
+    "ar": "أشعر بأنني قوي.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 9
+  },
+  {
+    "id": "175-2",
+    "word": "strong",
+    "level": 1,
+    "en": "The child looks strong.",
+    "ar": "يبدو الطفل قوي.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 9
+  },
+  {
+    "id": "175-3",
+    "word": "strong",
+    "level": 2,
+    "en": "It is good to be strong.",
+    "ar": "من الجيد أن تكون قوي.",
+    "rule": "نستخدم to be قبل الصفة.",
+    "unit": 9
+  },
+  {
+    "id": "176-1",
+    "word": "frog",
+    "level": 0,
+    "en": "The frog is here.",
+    "ar": "الـضفدع هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 9
+  },
+  {
+    "id": "176-2",
+    "word": "frog",
+    "level": 1,
+    "en": "A frog can move.",
+    "ar": "يمكن للـضفدع أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 9
+  },
+  {
+    "id": "176-3",
+    "word": "frog",
+    "level": 2,
+    "en": "I like the frog.",
+    "ar": "أنا أحب الـضفدع.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 9
+  },
+  {
+    "id": "177-1",
+    "word": "water",
+    "level": 0,
+    "en": "I like water.",
+    "ar": "أنا أحب ماء.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 9
+  },
+  {
+    "id": "177-2",
+    "word": "water",
+    "level": 1,
+    "en": "We have water at home.",
+    "ar": "لدينا ماء في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 9
+  },
+  {
+    "id": "177-3",
+    "word": "water",
+    "level": 2,
+    "en": "Please give me water.",
+    "ar": "من فضلك أعطني ماء.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 9
+  },
+  {
+    "id": "178-1",
+    "word": "school",
+    "level": 0,
+    "en": "This is my school.",
+    "ar": "هذا هو مدرسة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 9
+  },
+  {
+    "id": "178-2",
+    "word": "school",
+    "level": 1,
+    "en": "I use my school at school.",
+    "ar": "أستخدم مدرسة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 9
+  },
+  {
+    "id": "178-3",
+    "word": "school",
+    "level": 2,
+    "en": "My school is ready.",
+    "ar": "مدرسة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 9
+  },
+  {
+    "id": "179-1",
+    "word": "plate",
+    "level": 0,
+    "en": "Here is the plate.",
+    "ar": "ها هو طبق.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 9
+  },
+  {
+    "id": "179-2",
+    "word": "plate",
+    "level": 1,
+    "en": "The plate is in our home.",
+    "ar": "يوجد طبق في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 9
+  },
+  {
+    "id": "179-3",
+    "word": "plate",
+    "level": 2,
+    "en": "We need the plate today.",
+    "ar": "نحتاج إلى طبق اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 9
+  },
+  {
+    "id": "180-1",
+    "word": "mountain",
+    "level": 0,
+    "en": "Look at the mountain.",
+    "ar": "انظر إلى جبل.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 9
+  },
+  {
+    "id": "180-2",
+    "word": "mountain",
+    "level": 1,
+    "en": "The mountain is beautiful.",
+    "ar": "جبل جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 9
+  },
+  {
+    "id": "180-3",
+    "word": "mountain",
+    "level": 2,
+    "en": "We learn about the mountain.",
+    "ar": "نتعلم عن جبل.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 9
+  },
+  {
+    "id": "181-1",
+    "word": "heart",
+    "level": 0,
+    "en": "This is my heart.",
+    "ar": "هذا هو قلب الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 10
+  },
+  {
+    "id": "181-2",
+    "word": "heart",
+    "level": 1,
+    "en": "I can move my heart.",
+    "ar": "أستطيع تحريك قلب الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 10
+  },
+  {
+    "id": "181-3",
+    "word": "heart",
+    "level": 2,
+    "en": "I take care of my heart.",
+    "ar": "أعتني بـقلب الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 10
+  },
+  {
+    "id": "182-1",
+    "word": "open",
+    "level": 0,
+    "en": "I can open.",
+    "ar": "أستطيع أن أفتح.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 10
+  },
+  {
+    "id": "182-2",
+    "word": "open",
+    "level": 1,
+    "en": "We open at school.",
+    "ar": "نحن نفتح في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 10
+  },
+  {
+    "id": "182-3",
+    "word": "open",
+    "level": 2,
+    "en": "I want to open today.",
+    "ar": "أريد أن أفتح اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "183-1",
+    "word": "kind",
+    "level": 0,
+    "en": "I feel kind.",
+    "ar": "أشعر بأنني لطيف.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 10
+  },
+  {
+    "id": "183-2",
+    "word": "kind",
+    "level": 1,
+    "en": "The child looks kind.",
+    "ar": "يبدو الطفل لطيف.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 10
+  },
+  {
+    "id": "183-3",
+    "word": "kind",
+    "level": 2,
+    "en": "It is good to be kind.",
+    "ar": "من الجيد أن تكون لطيف.",
+    "rule": "نستخدم to be قبل الصفة.",
+    "unit": 10
+  },
+  {
+    "id": "184-1",
+    "word": "snake",
+    "level": 0,
+    "en": "The snake is here.",
+    "ar": "الـثعبان هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 10
+  },
+  {
+    "id": "184-2",
+    "word": "snake",
+    "level": 1,
+    "en": "A snake can move.",
+    "ar": "يمكن للـثعبان أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "184-3",
+    "word": "snake",
+    "level": 2,
+    "en": "I like the snake.",
+    "ar": "أنا أحب الـثعبان.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 10
+  },
+  {
+    "id": "185-1",
+    "word": "juice",
+    "level": 0,
+    "en": "I like juice.",
+    "ar": "أنا أحب عصير.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 10
+  },
+  {
+    "id": "185-2",
+    "word": "juice",
+    "level": 1,
+    "en": "We have juice at home.",
+    "ar": "لدينا عصير في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 10
+  },
+  {
+    "id": "185-3",
+    "word": "juice",
+    "level": 2,
+    "en": "Please give me juice.",
+    "ar": "من فضلك أعطني عصير.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 10
+  },
+  {
+    "id": "186-1",
+    "word": "teacher",
+    "level": 0,
+    "en": "This is my teacher.",
+    "ar": "هذا هو معلم الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 10
+  },
+  {
+    "id": "186-2",
+    "word": "teacher",
+    "level": 1,
+    "en": "I use my teacher at school.",
+    "ar": "أستخدم معلم الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 10
+  },
+  {
+    "id": "186-3",
+    "word": "teacher",
+    "level": 2,
+    "en": "My teacher is ready.",
+    "ar": "معلم الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 10
+  },
+  {
+    "id": "187-1",
+    "word": "spoon",
+    "level": 0,
+    "en": "Here is the spoon.",
+    "ar": "ها هو ملعقة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 10
+  },
+  {
+    "id": "187-2",
+    "word": "spoon",
+    "level": 1,
+    "en": "The spoon is in our home.",
+    "ar": "يوجد ملعقة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 10
+  },
+  {
+    "id": "187-3",
+    "word": "spoon",
+    "level": 2,
+    "en": "We need the spoon today.",
+    "ar": "نحتاج إلى ملعقة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 10
+  },
+  {
+    "id": "188-1",
+    "word": "hill",
+    "level": 0,
+    "en": "Look at the hill.",
+    "ar": "انظر إلى تل.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 10
+  },
+  {
+    "id": "188-2",
+    "word": "hill",
+    "level": 1,
+    "en": "The hill is beautiful.",
+    "ar": "تل جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 10
+  },
+  {
+    "id": "188-3",
+    "word": "hill",
+    "level": 2,
+    "en": "We learn about the hill.",
+    "ar": "نتعلم عن تل.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 10
+  },
+  {
+    "id": "189-1",
+    "word": "back",
+    "level": 0,
+    "en": "This is my back.",
+    "ar": "هذا هو ظهر الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 10
+  },
+  {
+    "id": "189-2",
+    "word": "back",
+    "level": 1,
+    "en": "I can move my back.",
+    "ar": "أستطيع تحريك ظهر الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 10
+  },
+  {
+    "id": "189-3",
+    "word": "back",
+    "level": 2,
+    "en": "I take care of my back.",
+    "ar": "أعتني بـظهر الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 10
+  },
+  {
+    "id": "190-1",
+    "word": "close",
+    "level": 0,
+    "en": "I can close.",
+    "ar": "أستطيع أن أغلق.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 10
+  },
+  {
+    "id": "190-2",
+    "word": "close",
+    "level": 1,
+    "en": "We close at school.",
+    "ar": "نحن نغلق في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 10
+  },
+  {
+    "id": "190-3",
+    "word": "close",
+    "level": 2,
+    "en": "I want to close today.",
+    "ar": "أريد أن أغلق اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "191-1",
+    "word": "beautiful",
+    "level": 0,
+    "en": "I feel beautiful.",
+    "ar": "أشعر بأنني جميل.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 10
+  },
+  {
+    "id": "191-2",
+    "word": "beautiful",
+    "level": 1,
+    "en": "The child looks beautiful.",
+    "ar": "يبدو الطفل جميل.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 10
+  },
+  {
+    "id": "191-3",
+    "word": "beautiful",
+    "level": 2,
+    "en": "It is good to be beautiful.",
+    "ar": "من الجيد أن تكون جميل.",
+    "rule": "نستخدم to be قبل الصفة.",
+    "unit": 10
+  },
+  {
+    "id": "192-1",
+    "word": "turtle",
+    "level": 0,
+    "en": "The turtle is here.",
+    "ar": "الـسلحفاة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 10
+  },
+  {
+    "id": "192-2",
+    "word": "turtle",
+    "level": 1,
+    "en": "A turtle can move.",
+    "ar": "يمكن للـسلحفاة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "192-3",
+    "word": "turtle",
+    "level": 2,
+    "en": "I like the turtle.",
+    "ar": "أنا أحب الـسلحفاة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 10
+  },
+  {
+    "id": "193-1",
+    "word": "egg",
+    "level": 0,
+    "en": "I like an egg.",
+    "ar": "أنا أحب بيضة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 10
+  },
+  {
+    "id": "193-2",
+    "word": "egg",
+    "level": 1,
+    "en": "We have an egg at home.",
+    "ar": "لدينا بيضة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 10
+  },
+  {
+    "id": "193-3",
+    "word": "egg",
+    "level": 2,
+    "en": "Please give me an egg.",
+    "ar": "من فضلك أعطني بيضة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 10
+  },
+  {
+    "id": "194-1",
+    "word": "student",
+    "level": 0,
+    "en": "This is my student.",
+    "ar": "هذا هو طالب الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 10
+  },
+  {
+    "id": "194-2",
+    "word": "student",
+    "level": 1,
+    "en": "I use my student at school.",
+    "ar": "أستخدم طالب الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 10
+  },
+  {
+    "id": "194-3",
+    "word": "student",
+    "level": 2,
+    "en": "My student is ready.",
+    "ar": "طالب الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 10
+  },
+  {
+    "id": "195-1",
+    "word": "fork",
+    "level": 0,
+    "en": "Here is the fork.",
+    "ar": "ها هو شوكة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 10
+  },
+  {
+    "id": "195-2",
+    "word": "fork",
+    "level": 1,
+    "en": "The fork is in our home.",
+    "ar": "يوجد شوكة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 10
+  },
+  {
+    "id": "195-3",
+    "word": "fork",
+    "level": 2,
+    "en": "We need the fork today.",
+    "ar": "نحتاج إلى شوكة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 10
+  },
+  {
+    "id": "196-1",
+    "word": "rock",
+    "level": 0,
+    "en": "Look at the rock.",
+    "ar": "انظر إلى صخرة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 10
+  },
+  {
+    "id": "196-2",
+    "word": "rock",
+    "level": 1,
+    "en": "The rock is beautiful.",
+    "ar": "صخرة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 10
+  },
+  {
+    "id": "196-3",
+    "word": "rock",
+    "level": 2,
+    "en": "We learn about the rock.",
+    "ar": "نتعلم عن صخرة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 10
+  },
+  {
+    "id": "197-1",
+    "word": "neck",
+    "level": 0,
+    "en": "This is my neck.",
+    "ar": "هذا هو رقبة الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 10
+  },
+  {
+    "id": "197-2",
+    "word": "neck",
+    "level": 1,
+    "en": "I can move my neck.",
+    "ar": "أستطيع تحريك رقبة الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 10
+  },
+  {
+    "id": "197-3",
+    "word": "neck",
+    "level": 2,
+    "en": "I take care of my neck.",
+    "ar": "أعتني بـرقبة الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 10
+  },
+  {
+    "id": "198-1",
+    "word": "help",
+    "level": 0,
+    "en": "I can help.",
+    "ar": "أستطيع أن أساعد.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 10
+  },
+  {
+    "id": "198-2",
+    "word": "help",
+    "level": 1,
+    "en": "We help at school.",
+    "ar": "نحن نساعد في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 10
+  },
+  {
+    "id": "198-3",
+    "word": "help",
+    "level": 2,
+    "en": "I want to help today.",
+    "ar": "أريد أن أساعد اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "199-1",
+    "word": "funny",
+    "level": 0,
+    "en": "I feel funny.",
+    "ar": "أشعر بأنني مضحك.",
+    "rule": "تأتي الصفة بعد feel.",
+    "unit": 10
+  },
+  {
+    "id": "199-2",
+    "word": "funny",
+    "level": 1,
+    "en": "The child looks funny.",
+    "ar": "يبدو الطفل مضحك.",
+    "rule": "تأتي الصفة بعد looks.",
+    "unit": 10
+  },
+  {
+    "id": "199-3",
+    "word": "funny",
+    "level": 2,
+    "en": "It is good to be funny.",
+    "ar": "من الجيد أن تكون مضحك.",
+    "rule": "نستخدم to be قبل الصفة.",
+    "unit": 10
+  },
+  {
+    "id": "200-1",
+    "word": "zebra",
+    "level": 0,
+    "en": "The zebra is here.",
+    "ar": "الـحمار وحشي هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 10
+  },
+  {
+    "id": "200-2",
+    "word": "zebra",
+    "level": 1,
+    "en": "A zebra can move.",
+    "ar": "يمكن للـحمار وحشي أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 10
+  },
+  {
+    "id": "200-3",
+    "word": "zebra",
+    "level": 2,
+    "en": "I like the zebra.",
+    "ar": "أنا أحب الـحمار وحشي.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 10
+  },
+  {
+    "id": "201-1",
+    "word": "cheese",
+    "level": 0,
+    "en": "I like cheese.",
+    "ar": "أنا أحب جبن.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 11
+  },
+  {
+    "id": "201-2",
+    "word": "cheese",
+    "level": 1,
+    "en": "We have cheese at home.",
+    "ar": "لدينا جبن في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "201-3",
+    "word": "cheese",
+    "level": 2,
+    "en": "Please give me cheese.",
+    "ar": "من فضلك أعطني جبن.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 11
+  },
+  {
+    "id": "202-1",
+    "word": "classroom",
+    "level": 0,
+    "en": "This is my classroom.",
+    "ar": "هذا هو فصل دراسي الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "202-2",
+    "word": "classroom",
+    "level": 1,
+    "en": "I use my classroom at school.",
+    "ar": "أستخدم فصل دراسي الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 11
+  },
+  {
+    "id": "202-3",
+    "word": "classroom",
+    "level": 2,
+    "en": "My classroom is ready.",
+    "ar": "فصل دراسي الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 11
+  },
+  {
+    "id": "203-1",
+    "word": "bottle",
+    "level": 0,
+    "en": "Here is the bottle.",
+    "ar": "ها هو زجاجة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 11
+  },
+  {
+    "id": "203-2",
+    "word": "bottle",
+    "level": 1,
+    "en": "The bottle is in our home.",
+    "ar": "يوجد زجاجة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 11
+  },
+  {
+    "id": "203-3",
+    "word": "bottle",
+    "level": 2,
+    "en": "We need the bottle today.",
+    "ar": "نحتاج إلى زجاجة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 11
+  },
+  {
+    "id": "204-1",
+    "word": "sand",
+    "level": 0,
+    "en": "Look at the sand.",
+    "ar": "انظر إلى رمل.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 11
+  },
+  {
+    "id": "204-2",
+    "word": "sand",
+    "level": 1,
+    "en": "The sand is beautiful.",
+    "ar": "رمل جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 11
+  },
+  {
+    "id": "204-3",
+    "word": "sand",
+    "level": 2,
+    "en": "We learn about the sand.",
+    "ar": "نتعلم عن رمل.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 11
+  },
+  {
+    "id": "205-1",
+    "word": "shoulder",
+    "level": 0,
+    "en": "This is my shoulder.",
+    "ar": "هذا هو كتف الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 11
+  },
+  {
+    "id": "205-2",
+    "word": "shoulder",
+    "level": 1,
+    "en": "I can move my shoulder.",
+    "ar": "أستطيع تحريك كتف الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 11
+  },
+  {
+    "id": "205-3",
+    "word": "shoulder",
+    "level": 2,
+    "en": "I take care of my shoulder.",
+    "ar": "أعتني بـكتف الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 11
+  },
+  {
+    "id": "206-1",
+    "word": "listen",
+    "level": 0,
+    "en": "I can listen.",
+    "ar": "أستطيع أن أستمع.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 11
+  },
+  {
+    "id": "206-2",
+    "word": "listen",
+    "level": 1,
+    "en": "We listen at school.",
+    "ar": "نحن نستمع في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 11
+  },
+  {
+    "id": "206-3",
+    "word": "listen",
+    "level": 2,
+    "en": "I want to listen today.",
+    "ar": "أريد أن أستمع اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 11
+  },
+  {
+    "id": "207-1",
+    "word": "quiet",
+    "level": 0,
+    "en": "The room is quiet.",
+    "ar": "الغرفة هادئة.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 11
+  },
+  {
+    "id": "207-2",
+    "word": "quiet",
+    "level": 1,
+    "en": "Please be quiet.",
+    "ar": "من فضلك كن هادئًا.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 11
+  },
+  {
+    "id": "207-3",
+    "word": "quiet",
+    "level": 2,
+    "en": "The library is quiet.",
+    "ar": "المكتبة هادئة.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 11
+  },
+  {
+    "id": "208-1",
+    "word": "giraffe",
+    "level": 0,
+    "en": "The giraffe is here.",
+    "ar": "الـزرافة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 11
+  },
+  {
+    "id": "208-2",
+    "word": "giraffe",
+    "level": 1,
+    "en": "A giraffe can move.",
+    "ar": "يمكن للـزرافة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 11
+  },
+  {
+    "id": "208-3",
+    "word": "giraffe",
+    "level": 2,
+    "en": "I like the giraffe.",
+    "ar": "أنا أحب الـزرافة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 11
+  },
+  {
+    "id": "209-1",
+    "word": "cake",
+    "level": 0,
+    "en": "I like a cake.",
+    "ar": "أنا أحب كعكة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 11
+  },
+  {
+    "id": "209-2",
+    "word": "cake",
+    "level": 1,
+    "en": "We have a cake at home.",
+    "ar": "لدينا كعكة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "209-3",
+    "word": "cake",
+    "level": 2,
+    "en": "Please give me a cake.",
+    "ar": "من فضلك أعطني كعكة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 11
+  },
+  {
+    "id": "210-1",
+    "word": "lesson",
+    "level": 0,
+    "en": "This is my lesson.",
+    "ar": "هذا هو درس الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "210-2",
+    "word": "lesson",
+    "level": 1,
+    "en": "I use my lesson at school.",
+    "ar": "أستخدم درس الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 11
+  },
+  {
+    "id": "210-3",
+    "word": "lesson",
+    "level": 2,
+    "en": "My lesson is ready.",
+    "ar": "درس الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 11
+  },
+  {
+    "id": "211-1",
+    "word": "box",
+    "level": 0,
+    "en": "Here is the box.",
+    "ar": "ها هو صندوق.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 11
+  },
+  {
+    "id": "211-2",
+    "word": "box",
+    "level": 1,
+    "en": "The box is in our home.",
+    "ar": "يوجد صندوق في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 11
+  },
+  {
+    "id": "211-3",
+    "word": "box",
+    "level": 2,
+    "en": "We need the box today.",
+    "ar": "نحتاج إلى صندوق اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 11
+  },
+  {
+    "id": "212-1",
+    "word": "forest",
+    "level": 0,
+    "en": "Look at the forest.",
+    "ar": "انظر إلى غابة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 11
+  },
+  {
+    "id": "212-2",
+    "word": "forest",
+    "level": 1,
+    "en": "The forest is beautiful.",
+    "ar": "غابة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 11
+  },
+  {
+    "id": "212-3",
+    "word": "forest",
+    "level": 2,
+    "en": "We learn about the forest.",
+    "ar": "نتعلم عن غابة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 11
+  },
+  {
+    "id": "213-1",
+    "word": "toe",
+    "level": 0,
+    "en": "This is my toe.",
+    "ar": "هذا هو إصبع قدم الخاص بي.",
+    "rule": "my تعني خاصتي.",
+    "unit": 11
+  },
+  {
+    "id": "213-2",
+    "word": "toe",
+    "level": 1,
+    "en": "I can move my toe.",
+    "ar": "أستطيع تحريك إصبع قدم الخاص بي.",
+    "rule": "نستخدم can للتعبير عن القدرة.",
+    "unit": 11
+  },
+  {
+    "id": "213-3",
+    "word": "toe",
+    "level": 2,
+    "en": "I take care of my toe.",
+    "ar": "أعتني بـإصبع قدم الخاص بي.",
+    "rule": "take care of تعني يعتني بـ.",
+    "unit": 11
+  },
+  {
+    "id": "214-1",
+    "word": "look",
+    "level": 0,
+    "en": "I can look.",
+    "ar": "أستطيع أن أنظر.",
+    "rule": "بعد can نستخدم الفعل في صورته الأساسية.",
+    "unit": 11
+  },
+  {
+    "id": "214-2",
+    "word": "look",
+    "level": 1,
+    "en": "We look at school.",
+    "ar": "نحن ننظر في المدرسة.",
+    "rule": "نستخدم الفعل بعد الفاعل We.",
+    "unit": 11
+  },
+  {
+    "id": "214-3",
+    "word": "look",
+    "level": 2,
+    "en": "I want to look today.",
+    "ar": "أريد أن أنظر اليوم.",
+    "rule": "want to يتبعها الفعل الأساسي.",
+    "unit": 11
+  },
+  {
+    "id": "215-1",
+    "word": "loud",
+    "level": 0,
+    "en": "The music is loud.",
+    "ar": "الموسيقى مرتفعة الصوت.",
+    "rule": "تأتي الصفة بعد is أو are.",
+    "unit": 11
+  },
+  {
+    "id": "215-2",
+    "word": "loud",
+    "level": 1,
+    "en": "The bell is loud.",
+    "ar": "الجرس مرتفع الصوت.",
+    "rule": "يمكن أن تأتي الصفة قبل الاسم أو بعد فعل الربط.",
+    "unit": 11
+  },
+  {
+    "id": "215-3",
+    "word": "loud",
+    "level": 2,
+    "en": "Please do not be loud.",
+    "ar": "من فضلك لا ترفع صوتك.",
+    "rule": "نستخدم الصفة لوصف الأشخاص والأشياء.",
+    "unit": 11
+  },
+  {
+    "id": "216-1",
+    "word": "bear",
+    "level": 0,
+    "en": "The bear is here.",
+    "ar": "الـدب هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 11
+  },
+  {
+    "id": "216-2",
+    "word": "bear",
+    "level": 1,
+    "en": "A bear can move.",
+    "ar": "يمكن للـدب أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 11
+  },
+  {
+    "id": "216-3",
+    "word": "bear",
+    "level": 2,
+    "en": "I like the bear.",
+    "ar": "أنا أحب الـدب.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 11
+  },
+  {
+    "id": "217-1",
+    "word": "cookie",
+    "level": 0,
+    "en": "I like a cookie.",
+    "ar": "أنا أحب بسكويت.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 11
+  },
+  {
+    "id": "217-2",
+    "word": "cookie",
+    "level": 1,
+    "en": "We have a cookie at home.",
+    "ar": "لدينا بسكويت في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "217-3",
+    "word": "cookie",
+    "level": 2,
+    "en": "Please give me a cookie.",
+    "ar": "من فضلك أعطني بسكويت.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 11
+  },
+  {
+    "id": "218-1",
+    "word": "letter",
+    "level": 0,
+    "en": "This is my letter.",
+    "ar": "هذا هو حرف الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 11
+  },
+  {
+    "id": "218-2",
+    "word": "letter",
+    "level": 1,
+    "en": "I use my letter at school.",
+    "ar": "أستخدم حرف الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 11
+  },
+  {
+    "id": "218-3",
+    "word": "letter",
+    "level": 2,
+    "en": "My letter is ready.",
+    "ar": "حرف الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 11
+  },
+  {
+    "id": "219-1",
+    "word": "key",
+    "level": 0,
+    "en": "Here is the key.",
+    "ar": "ها هو مفتاح.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 11
+  },
+  {
+    "id": "219-2",
+    "word": "key",
+    "level": 1,
+    "en": "The key is in our home.",
+    "ar": "يوجد مفتاح في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 11
+  },
+  {
+    "id": "219-3",
+    "word": "key",
+    "level": 2,
+    "en": "We need the key today.",
+    "ar": "نحتاج إلى مفتاح اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 11
+  },
+  {
+    "id": "220-1",
+    "word": "farm",
+    "level": 0,
+    "en": "Look at the farm.",
+    "ar": "انظر إلى مزرعة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 11
+  },
+  {
+    "id": "220-2",
+    "word": "farm",
+    "level": 1,
+    "en": "The farm is beautiful.",
+    "ar": "مزرعة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 11
+  },
+  {
+    "id": "220-3",
+    "word": "farm",
+    "level": 2,
+    "en": "We learn about the farm.",
+    "ar": "نتعلم عن مزرعة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 11
+  },
+  {
+    "id": "221-1",
+    "word": "fox",
+    "level": 0,
+    "en": "The fox is here.",
+    "ar": "الـثعلب هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 12
+  },
+  {
+    "id": "221-2",
+    "word": "fox",
+    "level": 1,
+    "en": "A fox can move.",
+    "ar": "يمكن للـثعلب أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 12
+  },
+  {
+    "id": "221-3",
+    "word": "fox",
+    "level": 2,
+    "en": "I like the fox.",
+    "ar": "أنا أحب الـثعلب.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 12
+  },
+  {
+    "id": "222-1",
+    "word": "pizza",
+    "level": 0,
+    "en": "I like a pizza.",
+    "ar": "أنا أحب بيتزا.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 12
+  },
+  {
+    "id": "222-2",
+    "word": "pizza",
+    "level": 1,
+    "en": "We have a pizza at home.",
+    "ar": "لدينا بيتزا في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "222-3",
+    "word": "pizza",
+    "level": 2,
+    "en": "Please give me a pizza.",
+    "ar": "من فضلك أعطني بيتزا.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 12
+  },
+  {
+    "id": "223-1",
+    "word": "number",
+    "level": 0,
+    "en": "This is my number.",
+    "ar": "هذا هو رقم الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "223-2",
+    "word": "number",
+    "level": 1,
+    "en": "I use my number at school.",
+    "ar": "أستخدم رقم الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 12
+  },
+  {
+    "id": "223-3",
+    "word": "number",
+    "level": 2,
+    "en": "My number is ready.",
+    "ar": "رقم الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 12
+  },
+  {
+    "id": "224-1",
+    "word": "lock",
+    "level": 0,
+    "en": "Here is the lock.",
+    "ar": "ها هو قفل.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 12
+  },
+  {
+    "id": "224-2",
+    "word": "lock",
+    "level": 1,
+    "en": "The lock is in our home.",
+    "ar": "يوجد قفل في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 12
+  },
+  {
+    "id": "224-3",
+    "word": "lock",
+    "level": 2,
+    "en": "We need the lock today.",
+    "ar": "نحتاج إلى قفل اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 12
+  },
+  {
+    "id": "225-1",
+    "word": "pond",
+    "level": 0,
+    "en": "Look at the pond.",
+    "ar": "انظر إلى بركة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 12
+  },
+  {
+    "id": "225-2",
+    "word": "pond",
+    "level": 1,
+    "en": "The pond is beautiful.",
+    "ar": "بركة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 12
+  },
+  {
+    "id": "225-3",
+    "word": "pond",
+    "level": 2,
+    "en": "We learn about the pond.",
+    "ar": "نتعلم عن بركة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 12
+  },
+  {
+    "id": "226-1",
+    "word": "mouse",
+    "level": 0,
+    "en": "The mouse is here.",
+    "ar": "الـفأر هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 12
+  },
+  {
+    "id": "226-2",
+    "word": "mouse",
+    "level": 1,
+    "en": "A mouse can move.",
+    "ar": "يمكن للـفأر أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 12
+  },
+  {
+    "id": "226-3",
+    "word": "mouse",
+    "level": 2,
+    "en": "I like the mouse.",
+    "ar": "أنا أحب الـفأر.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 12
+  },
+  {
+    "id": "227-1",
+    "word": "sandwich",
+    "level": 0,
+    "en": "I like a sandwich.",
+    "ar": "أنا أحب شطيرة.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 12
+  },
+  {
+    "id": "227-2",
+    "word": "sandwich",
+    "level": 1,
+    "en": "We have a sandwich at home.",
+    "ar": "لدينا شطيرة في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "227-3",
+    "word": "sandwich",
+    "level": 2,
+    "en": "Please give me a sandwich.",
+    "ar": "من فضلك أعطني شطيرة.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 12
+  },
+  {
+    "id": "228-1",
+    "word": "picture",
+    "level": 0,
+    "en": "This is my picture.",
+    "ar": "هذا هو صورة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "228-2",
+    "word": "picture",
+    "level": 1,
+    "en": "I use my picture at school.",
+    "ar": "أستخدم صورة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 12
+  },
+  {
+    "id": "228-3",
+    "word": "picture",
+    "level": 2,
+    "en": "My picture is ready.",
+    "ar": "صورة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 12
+  },
+  {
+    "id": "229-1",
+    "word": "phone",
+    "level": 0,
+    "en": "Here is the phone.",
+    "ar": "ها هو هاتف.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 12
+  },
+  {
+    "id": "229-2",
+    "word": "phone",
+    "level": 1,
+    "en": "The phone is in our home.",
+    "ar": "يوجد هاتف في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 12
+  },
+  {
+    "id": "229-3",
+    "word": "phone",
+    "level": 2,
+    "en": "We need the phone today.",
+    "ar": "نحتاج إلى هاتف اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 12
+  },
+  {
+    "id": "230-1",
+    "word": "island",
+    "level": 0,
+    "en": "Look at the island.",
+    "ar": "انظر إلى جزيرة.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 12
+  },
+  {
+    "id": "230-2",
+    "word": "island",
+    "level": 1,
+    "en": "The island is beautiful.",
+    "ar": "جزيرة جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 12
+  },
+  {
+    "id": "230-3",
+    "word": "island",
+    "level": 2,
+    "en": "We learn about the island.",
+    "ar": "نتعلم عن جزيرة.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 12
+  },
+  {
+    "id": "231-1",
+    "word": "parrot",
+    "level": 0,
+    "en": "The parrot is here.",
+    "ar": "الـببغاء هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 12
+  },
+  {
+    "id": "231-2",
+    "word": "parrot",
+    "level": 1,
+    "en": "A parrot can move.",
+    "ar": "يمكن للـببغاء أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 12
+  },
+  {
+    "id": "231-3",
+    "word": "parrot",
+    "level": 2,
+    "en": "I like the parrot.",
+    "ar": "أنا أحب الـببغاء.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 12
+  },
+  {
+    "id": "232-1",
+    "word": "ice cream",
+    "level": 0,
+    "en": "I like ice cream.",
+    "ar": "أنا أحب آيس كريم.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 12
+  },
+  {
+    "id": "232-2",
+    "word": "ice cream",
+    "level": 1,
+    "en": "We have ice cream at home.",
+    "ar": "لدينا آيس كريم في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "232-3",
+    "word": "ice cream",
+    "level": 2,
+    "en": "Please give me ice cream.",
+    "ar": "من فضلك أعطني آيس كريم.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 12
+  },
+  {
+    "id": "233-1",
+    "word": "story",
+    "level": 0,
+    "en": "This is my story.",
+    "ar": "هذا هو قصة الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "233-2",
+    "word": "story",
+    "level": 1,
+    "en": "I use my story at school.",
+    "ar": "أستخدم قصة الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 12
+  },
+  {
+    "id": "233-3",
+    "word": "story",
+    "level": 2,
+    "en": "My story is ready.",
+    "ar": "قصة الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 12
+  },
+  {
+    "id": "234-1",
+    "word": "television",
+    "level": 0,
+    "en": "Here is the television.",
+    "ar": "ها هو تلفاز.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 12
+  },
+  {
+    "id": "234-2",
+    "word": "television",
+    "level": 1,
+    "en": "The television is in our home.",
+    "ar": "يوجد تلفاز في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 12
+  },
+  {
+    "id": "234-3",
+    "word": "television",
+    "level": 2,
+    "en": "We need the television today.",
+    "ar": "نحتاج إلى تلفاز اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 12
+  },
+  {
+    "id": "235-1",
+    "word": "rainbow",
+    "level": 0,
+    "en": "Look at the rainbow.",
+    "ar": "انظر إلى قوس قزح.",
+    "rule": "Look at أمر للنظر إلى شيء.",
+    "unit": 12
+  },
+  {
+    "id": "235-2",
+    "word": "rainbow",
+    "level": 1,
+    "en": "The rainbow is beautiful.",
+    "ar": "قوس قزح جميل.",
+    "rule": "تأتي الصفة بعد is.",
+    "unit": 12
+  },
+  {
+    "id": "235-3",
+    "word": "rainbow",
+    "level": 2,
+    "en": "We learn about the rainbow.",
+    "ar": "نتعلم عن قوس قزح.",
+    "rule": "نستخدم about بمعنى عن.",
+    "unit": 12
+  },
+  {
+    "id": "236-1",
+    "word": "butterfly",
+    "level": 0,
+    "en": "The butterfly is here.",
+    "ar": "الـفراشة هنا.",
+    "rule": "جملة اسمية مع is.",
+    "unit": 12
+  },
+  {
+    "id": "236-2",
+    "word": "butterfly",
+    "level": 1,
+    "en": "A butterfly can move.",
+    "ar": "يمكن للـفراشة أن يتحرك.",
+    "rule": "نستخدم can قبل الفعل الأساسي.",
+    "unit": 12
+  },
+  {
+    "id": "236-3",
+    "word": "butterfly",
+    "level": 2,
+    "en": "I like the butterfly.",
+    "ar": "أنا أحب الـفراشة.",
+    "rule": "نستخدم I like للتعبير عن الإعجاب.",
+    "unit": 12
+  },
+  {
+    "id": "237-1",
+    "word": "yogurt",
+    "level": 0,
+    "en": "I like yogurt.",
+    "ar": "أنا أحب زبادي.",
+    "rule": "نستخدم like للتعبير عن التفضيل.",
+    "unit": 12
+  },
+  {
+    "id": "237-2",
+    "word": "yogurt",
+    "level": 1,
+    "en": "We have yogurt at home.",
+    "ar": "لدينا زبادي في المنزل.",
+    "rule": "نستخدم have للتعبير عن الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "237-3",
+    "word": "yogurt",
+    "level": 2,
+    "en": "Please give me yogurt.",
+    "ar": "من فضلك أعطني زبادي.",
+    "rule": "نستخدم Please للطلب المهذب.",
+    "unit": 12
+  },
+  {
+    "id": "238-1",
+    "word": "computer",
+    "level": 0,
+    "en": "This is my computer.",
+    "ar": "هذا هو حاسوب الخاص بي.",
+    "rule": "نستخدم my للدلالة على الملكية.",
+    "unit": 12
+  },
+  {
+    "id": "238-2",
+    "word": "computer",
+    "level": 1,
+    "en": "I use my computer at school.",
+    "ar": "أستخدم حاسوب الخاص بي في المدرسة.",
+    "rule": "الفعل يأتي بعد الفاعل I.",
+    "unit": 12
+  },
+  {
+    "id": "238-3",
+    "word": "computer",
+    "level": 2,
+    "en": "My computer is ready.",
+    "ar": "حاسوب الخاص بي جاهز.",
+    "rule": "نستخدم is مع الاسم المفرد.",
+    "unit": 12
+  },
+  {
+    "id": "239-1",
+    "word": "toy",
+    "level": 0,
+    "en": "Here is the toy.",
+    "ar": "ها هو لعبة.",
+    "rule": "Here is للتعريف بشيء.",
+    "unit": 12
+  },
+  {
+    "id": "239-2",
+    "word": "toy",
+    "level": 1,
+    "en": "The toy is in our home.",
+    "ar": "يوجد لعبة في منزلنا.",
+    "rule": "نستخدم in للدلالة على المكان.",
+    "unit": 12
+  },
+  {
+    "id": "239-3",
+    "word": "toy",
+    "level": 2,
+    "en": "We need the toy today.",
+    "ar": "نحتاج إلى لعبة اليوم.",
+    "rule": "نستخدم need للتعبير عن الحاجة.",
+    "unit": 12
+  }
+]

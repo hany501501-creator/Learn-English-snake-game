@@ -1,0 +1,26 @@
+{
+  "name": "مغامرة الثعبان التعليمية - الكلمات والجمل",
+  "short_name": "ثعبان الكلمات",
+  "description": "لعبة تعليم الإنجليزية للأطفال: الحروف والجمل وتكليف المعلم",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf7ff",
+  "theme_color": "#1867ad",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
